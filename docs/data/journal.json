@@ -16,22 +16,6 @@
       "order_id": "cf8fa1f4-cac7-4150-95f0-106e5fb6e328",
       "time": "2026-11-11 14:31:52"
     },
-    "XLP": {
-      "qty": 0.23856,
-      "cost": 21.348734399999998,
-      "sleeve": "ibs_etfs",
-      "day": "2026-11-23",
-      "order_id": "e3382f6f-362f-499b-9071-c824c3242ed6",
-      "time": "2026-11-23 14:30:00"
-    },
-    "VLO": {
-      "qty": 14.550898,
-      "cost": 4710.72867181312,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-11-24",
-      "order_id": "b556b57e-0a50-4ada-abe1-5f9ba0f75955",
-      "time": "2026-11-24 14:34:29"
-    },
     "MDT": {
       "qty": 49.994902,
       "cost": 4811.3838312810785,
@@ -39,14 +23,6 @@
       "day": "2026-11-25",
       "order_id": "8b047e8a-4810-4e89-97ef-1058c44af501",
       "time": "2026-11-25 14:34:39"
-    },
-    "PSX": {
-      "qty": 20.299618,
-      "cost": 4714.388338924882,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-11-25",
-      "order_id": "a329a7b1-8ac6-4b51-9037-1d036b008353",
-      "time": "2026-11-25 14:35:35"
     }
   },
   "seen": [
@@ -159,7 +135,10 @@
     "ac7b106d-0991-4202-aef6-85bdfbafafcb",
     "4e22aea9-24ac-4c13-b5c6-00278ddd61e9",
     "8b047e8a-4810-4e89-97ef-1058c44af501",
-    "a329a7b1-8ac6-4b51-9037-1d036b008353"
+    "a329a7b1-8ac6-4b51-9037-1d036b008353",
+    "ee708f4c-bd94-43f4-94d7-1332d2ff7fb9",
+    "faddf335-6678-4b23-b12d-eb42609f3c01",
+    "32cb7d56-d9bd-4fe9-8e8c-75e64f3cd998"
   ],
   "trades": [
     {
@@ -1042,6 +1021,57 @@
       "entry_time": "2026-11-20 14:33:19",
       "exit_time": "2026-11-25 14:34:36",
       "exit_order": "4e22aea9-24ac-4c13-b5c6-00278ddd61e9"
+    },
+    {
+      "symbol": "XLP",
+      "sleeve": "ibs_etfs",
+      "entry_day": "2026-11-23",
+      "exit_day": "2026-11-30",
+      "days": 7,
+      "qty": 0.23856,
+      "entry": 89.49,
+      "exit": 92.63,
+      "pnl": 0.75,
+      "ret": 0.03509,
+      "stop": false,
+      "entry_order": "e3382f6f-362f-499b-9071-c824c3242ed6",
+      "entry_time": "2026-11-23 14:30:00",
+      "exit_time": "2026-11-30 14:30:00",
+      "exit_order": "ee708f4c-bd94-43f4-94d7-1332d2ff7fb9"
+    },
+    {
+      "symbol": "PSX",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-11-25",
+      "exit_day": "2026-11-30",
+      "days": 5,
+      "qty": 20.299618,
+      "entry": 232.2402,
+      "exit": 244.8,
+      "pnl": 254.96,
+      "ret": 0.05408,
+      "stop": false,
+      "entry_order": "a329a7b1-8ac6-4b51-9037-1d036b008353",
+      "entry_time": "2026-11-25 14:35:35",
+      "exit_time": "2026-11-30 14:30:32",
+      "exit_order": "faddf335-6678-4b23-b12d-eb42609f3c01"
+    },
+    {
+      "symbol": "VLO",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-11-24",
+      "exit_day": "2026-11-30",
+      "days": 6,
+      "qty": 14.550898,
+      "entry": 323.7414,
+      "exit": 335.2567,
+      "pnl": 167.56,
+      "ret": 0.03557,
+      "stop": false,
+      "entry_order": "b556b57e-0a50-4ada-abe1-5f9ba0f75955",
+      "entry_time": "2026-11-24 14:34:29",
+      "exit_time": "2026-11-30 14:36:17",
+      "exit_order": "32cb7d56-d9bd-4fe9-8e8c-75e64f3cd998"
     }
   ]
 }

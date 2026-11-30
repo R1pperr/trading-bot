@@ -630,22 +630,10 @@
       "sleeve": "rsi2_stocks",
       "stop": 89.4939
     },
-    "PSX": {
-      "entry_date": "2026-11-25",
-      "sleeve": "rsi2_stocks"
-    },
-    "VLO": {
-      "entry_date": "2026-11-24",
-      "sleeve": "rsi2_stocks"
-    },
     "VNQ": {
       "entry_date": "2026-11-04",
       "sleeve": "rotation",
       "stop": 90.61455
-    },
-    "XLP": {
-      "entry_date": "2026-11-23",
-      "sleeve": "ibs_etfs"
     }
   },
   "rotation": {

@@ -17,7 +17,7 @@
     },
     {
       "sleeve": "ibs_etfs",
-      "trades": 17,
+      "trades": 18,
       "status": "waiting",
       "expectancy": null,
       "win_rate": null,
@@ -32,10 +32,10 @@
     },
     {
       "sleeve": "rsi2_stocks",
-      "trades": 30,
+      "trades": 32,
       "status": "ok",
-      "expectancy": -0.0013364999999999996,
-      "win_rate": 0.45,
+      "expectancy": 0.005279000000000001,
+      "win_rate": 0.55,
       "limits": {
         "expectancy_low": -0.02297,
         "expectancy_high": 0.02713,
