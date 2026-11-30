@@ -32,7 +32,7 @@
   {
     "symbol": "PSX",
     "asset_class": "stock",
-    "sleeve": "",
+    "sleeve": "rsi2_stocks",
     "qty": 20.299618,
     "avg_entry_price": 232.240249,
     "current_price": 245.0,
@@ -41,13 +41,13 @@
     "unrealized_pl_pct": 0.05494,
     "change_today_pct": 0.01189,
     "stop_price": 215.98,
-    "entry_date": "",
+    "entry_date": "2026-11-25",
     "stop_at_alpaca": false
   },
   {
     "symbol": "VLO",
     "asset_class": "stock",
-    "sleeve": "",
+    "sleeve": "rsi2_stocks",
     "qty": 14.550898,
     "avg_entry_price": 323.74144,
     "current_price": 333.99,
@@ -56,7 +56,7 @@
     "unrealized_pl_pct": 0.03166,
     "change_today_pct": 0.01397,
     "stop_price": 301.08,
-    "entry_date": "",
+    "entry_date": "2026-11-24",
     "stop_at_alpaca": false
   },
   {
@@ -65,11 +65,11 @@
     "sleeve": "rotation",
     "qty": 51.288433,
     "avg_entry_price": 97.46,
-    "current_price": 96.13,
-    "market_value": 4930.357064,
-    "unrealized_pl": -68.213616,
-    "unrealized_pl_pct": -0.01365,
-    "change_today_pct": -0.00114,
+    "current_price": 96.38,
+    "market_value": 4943.179173,
+    "unrealized_pl": -55.391507,
+    "unrealized_pl_pct": -0.01108,
+    "change_today_pct": 0.00145,
     "stop_price": 90.64,
     "entry_date": "2026-11-04",
     "stop_at_alpaca": true
@@ -77,16 +77,16 @@
   {
     "symbol": "XLP",
     "asset_class": "stock",
-    "sleeve": "",
+    "sleeve": "ibs_etfs",
     "qty": 0.23856,
     "avg_entry_price": 89.49,
-    "current_price": 92.5,
-    "market_value": 22.0668,
-    "unrealized_pl": 0.718066,
-    "unrealized_pl_pct": 0.03364,
-    "change_today_pct": -0.00194,
+    "current_price": 92.6,
+    "market_value": 22.090656,
+    "unrealized_pl": 0.741922,
+    "unrealized_pl_pct": 0.03475,
+    "change_today_pct": -0.00086,
     "stop_price": 83.23,
-    "entry_date": "",
+    "entry_date": "2026-11-23",
     "stop_at_alpaca": false
   }
 ]
