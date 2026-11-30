@@ -1,12 +1,12 @@
 {
   "last_run": {
-    "time_utc": "2026-11-30T15:23:17Z",
+    "time_utc": "2026-11-30T15:38:07Z",
     "status": "ok",
     "message": "The run finished normally."
   },
   "market_open": true,
-  "equity": 96742.81,
-  "day_change_pct": 0.0009033643643037159,
+  "equity": 96750.48,
+  "day_change_pct": 0.0009827183628559055,
   "kill_switch": {
     "on": false,
     "reason": ""
@@ -41,10 +41,10 @@
     "kill_switch_pct": 0.03
   },
   "cash": 82357.0,
-  "buying_power": 369708.27,
-  "invested": 14385.81,
-  "open_pl": -367.2,
-  "stock_value": 14385.81,
+  "buying_power": 369729.74,
+  "invested": 14393.48,
+  "open_pl": -359.53,
+  "stock_value": 14393.48,
   "crypto_value": 0,
   "crypto_trades_today": 0
 }
