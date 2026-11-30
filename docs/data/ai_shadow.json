@@ -16,6 +16,11 @@
   "ai_errors": 5,
   "latest": [
     {
+      "time_utc": "2026-11-30 14:09:14",
+      "symbol": "IVV",
+      "reason": "Prices have been volatile with a sharp slide followed by a big rebound, so the short-term signal looks unreliable and choppy rather than a clean trend."
+    },
+    {
       "time_utc": "2026-11-27 14:10:55",
       "symbol": "MPC",
       "reason": "The stock has fallen steadily and sharply over several weeks, with repeated large drops, so this looks like a persistent downtrend rather than a reliable short-term bounce setup."
@@ -59,11 +64,6 @@
       "time_utc": "2026-11-20 14:08:51",
       "symbol": "QQQ",
       "reason": "Prices have been in a persistent, choppy downtrend with sharp drops, and the latest close sits near the lows, so a bounce signal looks unreliable."
-    },
-    {
-      "time_utc": "2026-11-19 14:13:28",
-      "symbol": "AAOI",
-      "reason": "The stock has fallen sharply for weeks with violent swings, contradicting the long-term strength signal; the trend is a steep collapse, so the entry looks unreliable."
     }
   ]
 }

@@ -6,22 +6,22 @@
     "candidates": []
   },
   "stock": {
-    "day": "2026-11-27",
+    "day": "2026-11-30",
     "scanned": 497,
-    "found": 6,
+    "found": 4,
     "candidates": [
       {
         "rank": 1,
-        "symbol": "MPC",
-        "sleeve": "rsi2_stocks",
+        "symbol": "IVV",
+        "sleeve": "turn_of_month",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-11-27",
+        "signal_date": "2026-11-30",
         "name": "",
         "status": "vetoed",
         "ai_decision": "VETO",
-        "ai_reason": "The stock has fallen steadily and sharply over several weeks, with repeated large drops, so this looks like a persistent downtrend rather than a reliable short-term bounce setup.",
+        "ai_reason": "Prices have been volatile with a sharp slide followed by a big rebound, so the short-term signal looks unreliable and choppy rather than a clean trend.",
         "note": ""
       }
     ]

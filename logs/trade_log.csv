@@ -291,3 +291,7 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-11-26 21:13:26,DAILY_SUMMARY,,,,,,,,,,,,
 2026-11-27 14:10:55,AI_DECISION,MPC,BUY,2026-11-27,sleeve=rsi2_stocks; short-term entry signal,VETO,"The stock has fallen steadily and sharply over several weeks, with repeated large drops, so this looks like a persistent downtrend rather than a reliable short-term bounce setup.",,13.9451,346.34,,,96595.04
 2026-11-27 21:06:53,DAILY_SUMMARY,,,,,,,,,,,,
+2026-11-30 14:09:09,ORDER,XLP,,,sleeve=ibs_etfs; IBS exit rule,,,sell,0.2386,92.5,ee708f4c-bd94-43f4-94d7-1332d2ff7fb9,accepted,96769.21
+2026-11-30 14:09:09,ORDER,PSX,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,20.2996,245.0,faddf335-6678-4b23-b12d-eb42609f3c01,pending_new,96769.21
+2026-11-30 14:09:09,ORDER,VLO,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,14.5509,333.99,32cb7d56-d9bd-4fe9-8e8c-75e64f3cd998,pending_new,96769.21
+2026-11-30 14:09:14,AI_DECISION,IVV,BUY,2026-11-30,sleeve=turn_of_month; short-term entry signal,VETO,"Prices have been volatile with a sharp slide followed by a big rebound, so the short-term signal looks unreliable and choppy rather than a clean trend.",,6.6062,732.41,,,96769.21
