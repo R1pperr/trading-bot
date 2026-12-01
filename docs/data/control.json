@@ -4,8 +4,8 @@
   "realtime": "enforce"
  },
  "ai_record": {
-  "main": "of your last 50 calls, 39 have results; 14 approvals averaged -1.13% a trade (50% won); the 25 trades you vetoed would have averaged -7.85% after costs (so your vetoes helped).",
-  "realtime": "of your last 17 calls, 5 have results; the 5 trades you vetoed would have averaged +0.21% after costs (so your vetoes cost money)."
+  "main": "of your last 50 calls, 47 have results; 17 approvals averaged -0.20% a trade (59% won); the 30 trades you vetoed would have averaged -5.72% after costs (so your vetoes helped).",
+  "realtime": "of your last 18 calls, 5 have results; the 5 trades you vetoed would have averaged +0.21% after costs (so your vetoes cost money)."
  },
  "allocations": {
   "ibs_etfs": 0.2,
@@ -117,5 +117,5 @@
   },
   "turn_of_month": null
  },
- "updated_utc": "2026-11-28T03:29:12Z"
+ "updated_utc": "2026-12-01T10:08:47Z"
 }
