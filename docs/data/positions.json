@@ -5,14 +5,14 @@
     "sleeve": "rotation",
     "qty": 160.143788,
     "avg_entry_price": 30.866369,
-    "current_price": 29.35,
-    "market_value": 4700.220178,
-    "unrealized_pl": -242.837075,
-    "unrealized_pl_pct": -0.04913,
-    "change_today_pct": -0.00677,
+    "current_price": 29.64,
+    "market_value": 4746.661876,
+    "unrealized_pl": -196.395377,
+    "unrealized_pl_pct": -0.03973,
+    "change_today_pct": 0.00919,
     "stop_price": 28.71,
     "entry_date": "2026-11-11",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "MDT",
@@ -20,14 +20,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 49.994902,
     "avg_entry_price": 96.237489,
-    "current_price": 94.71,
-    "market_value": 4735.017168,
-    "unrealized_pl": -76.366663,
-    "unrealized_pl_pct": -0.01587,
-    "change_today_pct": -0.00734,
+    "current_price": 94.45,
+    "market_value": 4722.018494,
+    "unrealized_pl": -89.365337,
+    "unrealized_pl_pct": -0.01857,
+    "change_today_pct": -0.00306,
     "stop_price": 89.5,
     "entry_date": "2026-11-25",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "VNQ",
@@ -35,13 +35,13 @@
     "sleeve": "rotation",
     "qty": 51.288433,
     "avg_entry_price": 97.46,
-    "current_price": 95.37,
-    "market_value": 4891.377855,
-    "unrealized_pl": -107.192825,
-    "unrealized_pl_pct": -0.02144,
-    "change_today_pct": -0.00904,
+    "current_price": 95.29,
+    "market_value": 4887.274781,
+    "unrealized_pl": -111.295899,
+    "unrealized_pl_pct": -0.02227,
+    "change_today_pct": 0.00147,
     "stop_price": 90.64,
     "entry_date": "2026-11-04",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   }
 ]

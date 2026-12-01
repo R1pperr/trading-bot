@@ -7,7 +7,7 @@
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-11-30"
+    "stock": "2026-12-01"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -129,6 +129,18 @@
       "sleeve": "momentum_stocks",
       "spread": null,
       "symbol": "SNDK"
+    },
+    "410160c8-0b7f-486f-a986-a4a3ba398bda": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Prices show a gradual uptrend with modest daily swings; the latest dip is mild and not an extreme move, so the signal does not look unreliable.",
+      "day": "2026-12-01",
+      "equity": 96712.74,
+      "placed_utc": "2026-12-01T14:19:28Z",
+      "pre_open": true,
+      "qty": 53.02815,
+      "sleeve": "ibs_etfs",
+      "spread": "wide",
+      "symbol": "XLP"
     },
     "420b9e02-9c17-4cfa-8bbe-bdb158082de1": {
       "ai_decision": "APPROVE",
@@ -310,6 +322,30 @@
       "spread": "wide",
       "symbol": "SHEL"
     },
+    "95e63c58-e1b4-4c28-a5cb-77b743a51542": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Recent moves are moderate with a visible pullback and partial rebound; there is no extreme one-day spike or directionless chop that makes the dip-buy signal clearly unreliable.",
+      "day": "2026-12-01",
+      "equity": 96712.74,
+      "placed_utc": "2026-12-01T14:19:14Z",
+      "pre_open": true,
+      "qty": 85.074542,
+      "sleeve": "ibs_etfs",
+      "spread": "wide",
+      "symbol": "XLF"
+    },
+    "963b1e8f-9de2-4771-9e90-3b24664d394f": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Recent prices show a fairly clear downtrend with a modest bounce, and the latest day has no extreme move or erratic choppiness that makes the signal unreliable.",
+      "day": "2026-12-01",
+      "equity": 96712.74,
+      "placed_utc": "2026-12-01T14:19:21Z",
+      "pre_open": true,
+      "qty": 77.74336,
+      "sleeve": "ibs_etfs",
+      "spread": null,
+      "symbol": "XLE"
+    },
     "9816b8ed-bc1c-4bad-a108-24ba2acea5b9": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices show a steady uptrend with a modest recent pullback and no extreme one-day collapse or choppy action, so the dip-buy signal looks reasonably reliable.",
@@ -406,6 +442,18 @@
       "spread": "wide",
       "symbol": "XLF"
     },
+    "b17a2501-40c1-44de-aa20-2a353b34ce51": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Prices dipped and have since recovered steadily; the latest move is modest and shows no extreme one-day swing or directionless chop to make the signal unreliable.",
+      "day": "2026-12-01",
+      "equity": 96712.74,
+      "placed_utc": "2026-12-01T14:19:06Z",
+      "pre_open": true,
+      "qty": 9.527034,
+      "sleeve": "ibs_etfs",
+      "spread": "normal",
+      "symbol": "DIA"
+    },
     "b3f3d0b1-26c7-41e0-bca7-3bdd21c6782c": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices have trended upward over the month with only modest pullbacks recently, and there is no extreme one-day collapse or directionless chop undermining the oversold signal.",
@@ -429,6 +477,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "VLO"
+    },
+    "c56095b5-0cce-41fb-89a6-9f0e973a8515": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The latest drop is moderate, not extreme, and the prices show a mild pullback within a broader range, so the oversold signal looks reasonably usable.",
+      "day": "2026-12-01",
+      "equity": 96712.74,
+      "placed_utc": "2026-12-01T14:19:35Z",
+      "pre_open": true,
+      "qty": 141.849134,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "KDP"
     },
     "ccad54a1-56b1-439f-a2f8-1b1e28983cdc": {
       "ai_decision": "APPROVE",
@@ -625,6 +685,16 @@
       "sleeve": "rotation",
       "stop": 28.5975
     },
+    "DIA": {
+      "entry_date": "2026-12-01",
+      "sleeve": "ibs_etfs",
+      "stop": 472.0401
+    },
+    "KDP": {
+      "entry_date": "2026-12-01",
+      "sleeve": "rsi2_stocks",
+      "stop": 31.7037
+    },
     "MDT": {
       "entry_date": "2026-11-25",
       "sleeve": "rsi2_stocks",
@@ -634,6 +704,21 @@
       "entry_date": "2026-11-04",
       "sleeve": "rotation",
       "stop": 90.61455
+    },
+    "XLE": {
+      "entry_date": "2026-12-01",
+      "sleeve": "ibs_etfs",
+      "stop": 57.846
+    },
+    "XLF": {
+      "entry_date": "2026-12-01",
+      "sleeve": "ibs_etfs",
+      "stop": 52.8612
+    },
+    "XLP": {
+      "entry_date": "2026-12-01",
+      "sleeve": "ibs_etfs",
+      "stop": 84.8067
     }
   },
   "rotation": {
