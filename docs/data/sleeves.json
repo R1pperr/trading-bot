@@ -24,8 +24,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 4,
-      "value": 19524.92,
-      "open_pl": 26.82,
+      "value": 19498.0,
+      "open_pl": -0.11,
       "closed_pl": -1333.13
     },
     {
@@ -34,9 +34,9 @@
       "market": "stock",
       "allocation": 0.2,
       "enabled": true,
-      "positions": 2,
-      "value": 9610.19,
-      "open_pl": -80.18,
+      "positions": 5,
+      "value": 18388.47,
+      "open_pl": -43.92,
       "closed_pl": -705.73
     },
     {
@@ -46,8 +46,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 2,
-      "value": 9737.66,
-      "open_pl": -203.97,
+      "value": 9709.25,
+      "open_pl": -232.38,
       "closed_pl": -347.48
     },
     {
