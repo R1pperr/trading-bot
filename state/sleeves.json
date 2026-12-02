@@ -7,7 +7,7 @@
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-01"
+    "stock": "2026-12-02"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -93,6 +93,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "PANW"
+    },
+    "2c57a8d0-811b-43a0-86fe-a20d647b1b3a": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The stock has slid steadily without one extreme single-day collapse, which fits an oversold dip signal; nothing clearly marks it as unreliable.",
+      "day": "2026-12-02",
+      "equity": 96853.88,
+      "placed_utc": "2026-12-02T14:17:15Z",
+      "pre_open": true,
+      "qty": 10.138582,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "MSFT"
     },
     "31dc6e7f-6d6b-4cf7-8261-bc372af91927": {
       "ai_decision": "APPROVE",
@@ -237,6 +249,18 @@
       "sleeve": "ibs_etfs",
       "spread": null,
       "symbol": "XLE"
+    },
+    "824876f4-b7a6-4e6c-b1e4-912e01d15608": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Recent decline is a moderate pullback after a spike, not an extreme one-day collapse, and prices show a broadly steady range, so the oversold signal looks usable.",
+      "day": "2026-12-02",
+      "equity": 96853.88,
+      "placed_utc": "2026-12-02T14:17:30Z",
+      "pre_open": true,
+      "qty": 0.264082,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "ABBV"
     },
     "8a4a0254-5476-4f8b-b629-345aa162ed18": {
       "ai_decision": "APPROVE",
@@ -610,6 +634,18 @@
       "spread": "wide",
       "symbol": "XLP"
     },
+    "f4858f85-5f02-4797-b48a-cb0520f8ac71": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Price has pulled back steadily over several days after a prior uptrend, with no extreme one-day drop or choppy, trendless action, so the oversold signal looks reasonable.",
+      "day": "2026-12-02",
+      "equity": 96853.88,
+      "placed_utc": "2026-12-02T14:17:22Z",
+      "pre_open": true,
+      "qty": 51.512541,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "KO"
+    },
     "f4f3c963-2ff9-4e20-a4e2-a4a9d55ec677": {
       "ai_decision": "APPROVE",
       "ai_reason": "Recent prices show a modest pullback within a choppy but range-bound pattern; no single extreme move stands out, so the dip-buy signal looks reasonable.",
@@ -660,26 +696,27 @@
     }
   },
   "momentum": {
-    "month": "2026-11",
-    "stopped": [
-      "RVMD",
-      "MRNA",
-      "SNDK"
-    ],
+    "month": "2026-12",
+    "stopped": [],
     "targets": [
-      "AXTI",
-      "SNDK",
-      "TXG",
       "MRNA",
-      "TWST",
-      "LITE",
+      "SNDK",
+      "AXTI",
       "MU",
       "DELL",
-      "RVMD",
-      "AAOI"
+      "ASX",
+      "OKTA",
+      "LITE",
+      "AAOI",
+      "HPE"
     ]
   },
   "positions": {
+    "ABBV": {
+      "entry_date": "2026-12-02",
+      "sleeve": "rsi2_stocks",
+      "stop": 264.83145
+    },
     "DBC": {
       "entry_date": "2026-11-11",
       "sleeve": "rotation",
@@ -695,10 +732,20 @@
       "sleeve": "rsi2_stocks",
       "stop": 31.7037
     },
+    "KO": {
+      "entry_date": "2026-12-02",
+      "sleeve": "rsi2_stocks",
+      "stop": 87.4293
+    },
     "MDT": {
       "entry_date": "2026-11-25",
       "sleeve": "rsi2_stocks",
       "stop": 89.4939
+    },
+    "MSFT": {
+      "entry_date": "2026-12-02",
+      "sleeve": "rsi2_stocks",
+      "stop": 444.2145
     },
     "VNQ": {
       "entry_date": "2026-11-04",
@@ -722,14 +769,12 @@
     }
   },
   "rotation": {
-    "month": "2026-11",
-    "stopped": [
-      "EFA"
-    ],
+    "month": "2026-12",
+    "stopped": [],
     "targets": [
       "DBC",
       "VNQ",
-      "EFA"
+      "SPY"
     ]
   },
   "stop_fills": [
