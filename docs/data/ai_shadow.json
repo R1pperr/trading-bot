@@ -16,54 +16,54 @@
   "ai_errors": 5,
   "latest": [
     {
-      "time_utc": "2026-12-02 14:18:44",
+      "time_utc": "2026-12-03 14:20:25",
       "symbol": "HPE",
-      "reason": "Prices have been very choppy with a sharp slide from the recent peak and wild one-day swings, including a huge spike then collapse, so the signal looks unreliable."
+      "reason": "The stock has fallen sharply over the past month with wild, erratic swings, including a huge one-day jump and immediate reversal, so the long-term signal looks unreliable."
     },
     {
-      "time_utc": "2026-12-02 14:18:38",
+      "time_utc": "2026-12-03 14:20:17",
       "symbol": "AAOI",
-      "reason": "The stock has fallen sharply over the past month with violent daily swings, so the long-term strength signal looks unreliable and the price action is erratic."
+      "reason": "The stock has fallen sharply for weeks with violent daily swings, contradicting the strong-momentum premise and making the long-term entry signal look unreliable right now."
     },
     {
-      "time_utc": "2026-12-02 14:18:31",
+      "time_utc": "2026-12-03 14:20:10",
       "symbol": "LITE",
-      "reason": "Price has swung wildly, collapsing by roughly half from its peak with huge daily reversals and no steady trend, so the long-term signal looks unreliable."
+      "reason": "Prices have swung wildly with repeated large daily drops and rebounds, and the stock fell far from its recent peak, so the long-term signal looks unreliable."
     },
     {
-      "time_utc": "2026-12-02 14:18:24",
+      "time_utc": "2026-12-03 14:20:03",
       "symbol": "OKTA",
-      "reason": "Prices have swung sharply up and down with several large one-day jumps and drops, so there is no steady trend and the signal looks unreliable."
+      "reason": "Prices have been very choppy, with a sharp drop, a big rebound, and repeated large swings both ways, so there is no clear trend to trust."
     },
     {
-      "time_utc": "2026-12-02 14:18:17",
+      "time_utc": "2026-12-03 14:19:57",
       "symbol": "ASX",
-      "reason": "Prices have been extremely choppy with several large one-day plunges and sharp rebounds, and the stock is well below its earlier highs, so the strong-momentum signal looks unreliable."
+      "reason": "Prices have swung wildly with several sharp one-day drops and rebounds, and the stock is well below its earlier level, so the long-term strength signal looks unreliable."
     },
     {
-      "time_utc": "2026-12-02 14:18:11",
+      "time_utc": "2026-12-03 14:19:50",
       "symbol": "DELL",
-      "reason": "The stock has fallen sharply over the past month with violent, choppy daily swings, including a huge drop and rebound, so the long-term entry signal looks unreliable."
+      "reason": "Prices have swung wildly with a steep slide and huge one-day jumps, so there is no steady trend and the long-term signal looks unreliable."
     },
     {
-      "time_utc": "2026-12-02 14:18:04",
+      "time_utc": "2026-12-03 14:19:42",
       "symbol": "MU",
-      "reason": "Prices have been extremely choppy with large sharp swings and a steep decline from the recent peak, so the long-term signal looks unreliable right now."
+      "reason": "Prices have been extremely choppy with huge swings both ways and a sharp overall decline from the highs, so there is no reliable trend to support entry."
     },
     {
-      "time_utc": "2026-12-02 14:17:57",
+      "time_utc": "2026-12-03 14:19:36",
       "symbol": "AXTI",
-      "reason": "The stock has fallen sharply from its peak with violent swings in both directions, so the long-term strength signal looks unreliable and the price action is very choppy."
+      "reason": "Prices have been extremely volatile with violent swings and a steep decline from the recent peak, so the long-term signal looks unreliable right now."
     },
     {
-      "time_utc": "2026-12-02 14:17:51",
+      "time_utc": "2026-12-03 14:19:28",
       "symbol": "SNDK",
-      "reason": "The stock has collapsed by more than half in about a month with violent swings, so the long-term strength signal looks stale and unreliable."
+      "reason": "The price has collapsed by more than half in a month with violent swings both ways, so the long-term strength signal looks unreliable right now."
     },
     {
-      "time_utc": "2026-12-02 14:17:44",
+      "time_utc": "2026-12-03 14:19:22",
       "symbol": "MRNA",
-      "reason": "Prices have swung wildly in both directions with sharp drops and spikes, showing no steady trend, so the long-term strength signal looks unreliable right now."
+      "reason": "Prices have swung wildly in both directions over the past month, with sharp drops and rebounds and no steady trend, so the long-term signal looks unreliable."
     }
   ]
 }

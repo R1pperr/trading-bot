@@ -3,11 +3,11 @@
     "ibs_etfs": -1333.13,
     "momentum_stocks": -453.79,
     "rotation": -347.48,
-    "rsi2_stocks": -705.73
+    "rsi2_stocks": -673.9
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-02"
+    "stock": "2026-12-03"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -202,6 +202,18 @@
       "spread": "wide",
       "symbol": "XLB"
     },
+    "500e9218-8325-432e-b073-11b04b579956": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Stock is in a steady uptrend with a modest recent pullback and no extreme one-day move or choppiness, so the oversold dip signal looks reasonably reliable.",
+      "day": "2026-12-03",
+      "equity": 96494.6,
+      "placed_utc": "2026-12-03T14:19:00Z",
+      "pre_open": true,
+      "qty": 38.104012,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "WMT"
+    },
     "595ee9ee-a59f-487a-92a8-c6fe0ed75166": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices show a steady uptrend with only mild recent pullback, no extreme one-day move or choppiness, so the dip-buy signal looks reasonably reliable.",
@@ -249,6 +261,18 @@
       "sleeve": "ibs_etfs",
       "spread": null,
       "symbol": "XLE"
+    },
+    "7ada2952-3a0e-4784-b2e9-706b5fa76785": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent drop is a sharp but not extreme one-day move, and the oversold signal fits the strategy; prices show swings but no clear unreliability.",
+      "day": "2026-12-03",
+      "equity": 96494.6,
+      "placed_utc": "2026-12-03T14:19:07Z",
+      "pre_open": true,
+      "qty": 0.259054,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "HCA"
     },
     "824876f4-b7a6-4e6c-b1e4-912e01d15608": {
       "ai_decision": "APPROVE",
@@ -727,10 +751,10 @@
       "sleeve": "ibs_etfs",
       "stop": 472.0401
     },
-    "KDP": {
-      "entry_date": "2026-12-01",
+    "HCA": {
+      "entry_date": "2026-12-03",
       "sleeve": "rsi2_stocks",
-      "stop": 31.7037
+      "stop": 424.9542
     },
     "KO": {
       "entry_date": "2026-12-02",
@@ -751,6 +775,11 @@
       "entry_date": "2026-11-04",
       "sleeve": "rotation",
       "stop": 90.61455
+    },
+    "WMT": {
+      "entry_date": "2026-12-03",
+      "sleeve": "rsi2_stocks",
+      "stop": 117.7566
     },
     "XLE": {
       "entry_date": "2026-12-01",
