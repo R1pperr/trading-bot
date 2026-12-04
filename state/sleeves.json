@@ -811,6 +811,10 @@
       "sleeve": "rotation",
       "stop": 28.5975
     },
+    "DIA": {
+      "entry_date": "2026-12-01",
+      "sleeve": "ibs_etfs"
+    },
     "HCA": {
       "entry_date": "2026-12-03",
       "sleeve": "rsi2_stocks",
@@ -865,6 +869,14 @@
       "entry_date": "2026-12-01",
       "sleeve": "ibs_etfs",
       "stop": 57.846
+    },
+    "XLF": {
+      "entry_date": "2026-12-01",
+      "sleeve": "ibs_etfs"
+    },
+    "XLP": {
+      "entry_date": "2026-12-01",
+      "sleeve": "ibs_etfs"
     }
   },
   "rotation": {
