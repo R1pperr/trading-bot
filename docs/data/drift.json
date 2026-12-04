@@ -17,10 +17,10 @@
     },
     {
       "sleeve": "ibs_etfs",
-      "trades": 18,
-      "status": "waiting",
-      "expectancy": null,
-      "win_rate": null,
+      "trades": 21,
+      "status": "outside",
+      "expectancy": -0.015342,
+      "win_rate": 0.5,
       "limits": {
         "expectancy_low": -0.00948,
         "expectancy_high": 0.0089,
@@ -28,7 +28,9 @@
         "win_high": 0.85,
         "trades": 957
       },
-      "problems": []
+      "problems": [
+        "average per trade -1.53%, tested range -0.95% to +0.89%"
+      ]
     },
     {
       "sleeve": "rsi2_stocks",
@@ -76,5 +78,7 @@
       "problems": []
     }
   ],
-  "warned": {}
+  "warned": {
+    "ibs_etfs": "2026-12-04"
+  }
 }
