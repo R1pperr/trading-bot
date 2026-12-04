@@ -1,13 +1,13 @@
 {
   "closed_pl": {
-    "ibs_etfs": -1333.13,
+    "ibs_etfs": -1192.69,
     "momentum_stocks": -453.79,
     "rotation": -347.48,
     "rsi2_stocks": -673.9
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-03"
+    "stock": "2026-12-04"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -58,6 +58,18 @@
       "spread": "wide",
       "symbol": "COP"
     },
+    "1c5241bb-0aa4-4464-9d6b-0d6106dc90e1": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Prices were volatile with sharp swings, but they have steadily recovered from the dip and no extreme move in the latest sessions suggests the signal is unreliable.",
+      "day": "2026-12-04",
+      "equity": 96907.88,
+      "placed_utc": "2026-12-04T14:10:13Z",
+      "pre_open": true,
+      "qty": 6.581716,
+      "sleeve": "rotation",
+      "spread": "normal",
+      "symbol": "SPY"
+    },
     "25a41c39-e981-4728-a55f-adf0049b65a6": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices have moved in a narrow range, and the latest jump is sizable but not extreme enough to clearly signal an unreliable setup or a likely reversal.",
@@ -81,6 +93,18 @@
       "sleeve": "ibs_etfs",
       "spread": "wide",
       "symbol": "XLI"
+    },
+    "2a2ca9a2-ddfd-46e2-80f1-1cf893c2c178": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Prices are volatile but have recovered strongly toward recent highs, with no single extreme final-day move, and past vetoes have cost money.",
+      "day": "2026-12-04",
+      "equity": 96907.88,
+      "placed_utc": "2026-12-04T14:10:21Z",
+      "pre_open": true,
+      "qty": 7.876768,
+      "sleeve": "momentum_stocks",
+      "spread": "wide",
+      "symbol": "MRNA"
     },
     "2aab6f80-a394-4f3e-bbdf-aad3af9e4bc5": {
       "ai_decision": "APPROVE",
@@ -178,6 +202,18 @@
       "spread": "normal",
       "symbol": "IBIT"
     },
+    "436904fa-5f1a-4d47-aba8-8b626ea50ab5": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Recent prices show a modest pullback within a generally upward drift, with no extreme one-day collapse or unusually choppy action, so the dip-buy signal looks reasonable.",
+      "day": "2026-12-04",
+      "equity": 96907.88,
+      "placed_utc": "2026-12-04T14:10:06Z",
+      "pre_open": true,
+      "qty": 0.153808,
+      "sleeve": "rsi2_stocks",
+      "spread": null,
+      "symbol": "AAPL"
+    },
     "438bd6f1-f35e-4203-aa57-5ffd2d6a6909": {
       "ai_decision": "APPROVE",
       "ai_reason": "The fund is in a steady uptrend with ordinary daily moves; the latest drop is a modest pullback, not an extreme move or choppy, trendless action.",
@@ -213,6 +249,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "WMT"
+    },
+    "525964ac-d441-4c08-b202-e3828848783b": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Although the latest day jumped sharply, the stock has been recovering with large swings both ways, and past vetoes cost money, so no clear reason to block.",
+      "day": "2026-12-04",
+      "equity": 96907.88,
+      "placed_utc": "2026-12-04T14:11:03Z",
+      "pre_open": true,
+      "qty": 8.353407,
+      "sleeve": "momentum_stocks",
+      "spread": "wide",
+      "symbol": "OKTA"
     },
     "595ee9ee-a59f-487a-92a8-c6fe0ed75166": {
       "ai_decision": "APPROVE",
@@ -273,6 +321,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "HCA"
+    },
+    "80ed4bcd-9bc3-4e81-bf57-7f00f3ad8d83": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "Although the stock fell sharply over the past month, it has rebounded recently, and the long-term momentum signal and my vetoes' poor record favor letting the trade proceed.",
+      "day": "2026-12-04",
+      "equity": 96907.88,
+      "placed_utc": "2026-12-04T14:10:28Z",
+      "pre_open": true,
+      "qty": 19.882617,
+      "sleeve": "momentum_stocks",
+      "spread": "wide",
+      "symbol": "SNDK"
     },
     "824876f4-b7a6-4e6c-b1e4-912e01d15608": {
       "ai_decision": "APPROVE",
@@ -736,6 +796,11 @@
     ]
   },
   "positions": {
+    "AAPL": {
+      "entry_date": "2026-12-04",
+      "sleeve": "rsi2_stocks",
+      "stop": 324.8583
+    },
     "ABBV": {
       "entry_date": "2026-12-02",
       "sleeve": "rsi2_stocks",
@@ -745,11 +810,6 @@
       "entry_date": "2026-11-11",
       "sleeve": "rotation",
       "stop": 28.5975
-    },
-    "DIA": {
-      "entry_date": "2026-12-01",
-      "sleeve": "ibs_etfs",
-      "stop": 472.0401
     },
     "HCA": {
       "entry_date": "2026-12-03",
@@ -766,10 +826,30 @@
       "sleeve": "rsi2_stocks",
       "stop": 89.4939
     },
+    "MRNA": {
+      "entry_date": "2026-12-04",
+      "sleeve": "momentum_stocks",
+      "stop": 228.8358
+    },
     "MSFT": {
       "entry_date": "2026-12-02",
       "sleeve": "rsi2_stocks",
       "stop": 444.2145
+    },
+    "OKTA": {
+      "entry_date": "2026-12-04",
+      "sleeve": "momentum_stocks",
+      "stop": 215.7786
+    },
+    "SNDK": {
+      "entry_date": "2026-12-04",
+      "sleeve": "momentum_stocks",
+      "stop": 90.6564
+    },
+    "SPY": {
+      "entry_date": "2026-12-04",
+      "sleeve": "rotation",
+      "stop": 684.6567
     },
     "VNQ": {
       "entry_date": "2026-11-04",
@@ -785,16 +865,6 @@
       "entry_date": "2026-12-01",
       "sleeve": "ibs_etfs",
       "stop": 57.846
-    },
-    "XLF": {
-      "entry_date": "2026-12-01",
-      "sleeve": "ibs_etfs",
-      "stop": 52.8612
-    },
-    "XLP": {
-      "entry_date": "2026-12-01",
-      "sleeve": "ibs_etfs",
-      "stop": 84.8067
     }
   },
   "rotation": {

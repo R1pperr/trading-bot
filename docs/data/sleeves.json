@@ -23,10 +23,10 @@
       "market": "stock",
       "allocation": 0.2,
       "enabled": true,
-      "positions": 4,
-      "value": 19443.09,
-      "open_pl": -55.01,
-      "closed_pl": -1333.13
+      "positions": 1,
+      "value": 4900.79,
+      "open_pl": -54.61,
+      "closed_pl": -1192.69
     },
     {
       "name": "rsi2_stocks",
@@ -35,8 +35,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 6,
-      "value": 19248.97,
-      "open_pl": -202.3,
+      "value": 19334.43,
+      "open_pl": -116.83,
       "closed_pl": -673.9
     },
     {
@@ -46,8 +46,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 2,
-      "value": 9707.24,
-      "open_pl": -234.39,
+      "value": 9762.63,
+      "open_pl": -179.0,
       "closed_pl": -347.48
     },
     {
