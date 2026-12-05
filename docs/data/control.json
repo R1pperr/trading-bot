@@ -4,13 +4,13 @@
   "realtime": "enforce"
  },
  "ai_record": {
-  "main": "of your last 50 calls, 17 have results; 10 approvals averaged +1.66% a trade (100% won); the 7 trades you vetoed would have averaged +3.61% after costs (so your vetoes cost money).",
-  "realtime": "of your last 20 calls, 5 have results; the 5 trades you vetoed would have averaged +0.21% after costs (so your vetoes cost money)."
+  "main": "of your last 50 calls, 11 have results; 8 approvals averaged +1.93% a trade (88% won); the 3 trades you vetoed would have averaged +6.59% after costs (so your vetoes cost money).",
+  "realtime": "of your last 20 calls, 4 have results; the 4 trades you vetoed would have averaged -0.04% after costs (so your vetoes helped)."
  },
  "allocations": {
-  "ibs_etfs": 0.2,
-  "rsi2_stocks": 0.2,
-  "turn_of_month": 0.2
+  "ibs_etfs": 0.0,
+  "rsi2_stocks": 0.3,
+  "turn_of_month": 0.3
  },
  "fixes": {
   "ibs_etfs": {
@@ -86,7 +86,9 @@
    "vol_sizing": false
   }
  },
- "paused": [],
+ "paused": [
+  "ibs_etfs"
+ ],
  "shadow": {
   "ibs_etfs": null,
   "momentum_stocks": null,
@@ -117,5 +119,5 @@
   },
   "turn_of_month": null
  },
- "updated_utc": "2026-12-04T10:47:25Z"
+ "updated_utc": "2026-12-05T03:01:48Z"
 }
