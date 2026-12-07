@@ -849,6 +849,10 @@
       "sleeve": "rsi2_stocks",
       "stop": 324.8583
     },
+    "ABBV": {
+      "entry_date": "2026-12-02",
+      "sleeve": "rsi2_stocks"
+    },
     "AON": {
       "entry_date": "2026-12-07",
       "sleeve": "rsi2_stocks",
@@ -864,10 +868,34 @@
       "sleeve": "rotation",
       "stop": 28.5975
     },
+    "HCA": {
+      "entry_date": "2026-12-03",
+      "sleeve": "rsi2_stocks"
+    },
+    "KO": {
+      "entry_date": "2026-12-02",
+      "sleeve": "rsi2_stocks"
+    },
+    "MDT": {
+      "entry_date": "2026-11-25",
+      "sleeve": "rsi2_stocks"
+    },
+    "MRNA": {
+      "entry_date": "2026-12-04",
+      "sleeve": "momentum_stocks"
+    },
     "MSFT": {
       "entry_date": "2026-12-02",
       "sleeve": "rsi2_stocks",
       "stop": 444.2145
+    },
+    "OKTA": {
+      "entry_date": "2026-12-04",
+      "sleeve": "momentum_stocks"
+    },
+    "SNDK": {
+      "entry_date": "2026-12-04",
+      "sleeve": "momentum_stocks"
     },
     "SPY": {
       "entry_date": "2026-12-04",
@@ -893,6 +921,10 @@
       "entry_date": "2026-12-03",
       "sleeve": "rsi2_stocks",
       "stop": 117.7566
+    },
+    "XLE": {
+      "entry_date": "2026-12-01",
+      "sleeve": "ibs_etfs"
     }
   },
   "rotation": {

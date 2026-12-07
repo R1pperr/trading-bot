@@ -361,17 +361,17 @@
   },
   {
     "date": "2026-12-07",
-    "equity": 96791.86,
+    "equity": 96773.75,
     "cash": 52141.31,
-    "short": 9525.16,
-    "medium": 14511.68,
-    "long": 0.0,
+    "short": 24340.33,
+    "medium": 14512.67,
+    "long": 5779.44,
     "sleeves": {
       "turn_of_month": 0.0,
-      "ibs_etfs": -1226.93,
-      "rsi2_stocks": -735.64,
-      "rotation": -603.27,
-      "momentum_stocks": -557.41
+      "ibs_etfs": -1265.06,
+      "rsi2_stocks": -720.43,
+      "rotation": -602.28,
+      "momentum_stocks": -659.38
     }
   }
 ]
