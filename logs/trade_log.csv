@@ -360,3 +360,26 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-04 14:11:03,AI_DECISION,OKTA,BUY,2026-12-04,sleeve=momentum_stocks; long-term entry signal,APPROVE,"Although the latest day jumped sharply, the stock has been recovering with large swings both ways, and past vetoes cost money, so no clear reason to block.",,8.3534,232.02,,,96907.88
 2026-12-04 14:11:03,ORDER,OKTA,BUY,2026-12-04,sleeve=momentum_stocks; long-term entry signal,APPROVE,"Although the latest day jumped sharply, the stock has been recovering with large swings both ways, and past vetoes cost money, so no clear reason to block.",buy,8.3534,232.02,525964ac-d441-4c08-b202-e3828848783b,pending_new,96907.88
 2026-12-04 21:07:48,DAILY_SUMMARY,,,,,,,,,,,,
+2026-12-07 14:08:11,ORDER,XLE,,,sleeve=ibs_etfs; IBS exit rule,,,sell,77.7434,63.3,23a10acb-a2c4-4555-8ff7-28130ccb6277,pending_new,96791.23
+2026-12-07 14:08:11,ORDER,ABBV,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,0.2641,291.9419,858c957c-2552-4b1a-a8f6-bdcc919c3ef2,pending_new,96791.23
+2026-12-07 14:08:11,ORDER,HCA,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,0.2591,474.0,5d8df03e-95d5-4bef-a27b-3c51e386787c,pending_new,96791.23
+2026-12-07 14:08:11,ORDER,KO,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,51.5125,96.7,ee7155af-cbc5-488a-90cd-4197cd71ee82,pending_new,96791.23
+2026-12-07 14:08:11,ORDER,MDT,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,49.9949,94.75,1c2c8566-339f-41ce-909e-c0533efa490b,pending_new,96791.23
+2026-12-07 14:08:11,ORDER,MRNA,,,sleeve=momentum_stocks; SPY closed below its 200-day average,,,sell,7.8768,250.0835,843ee932-bbc4-4d7a-a16c-4b6687c50318,pending_new,96791.23
+2026-12-07 14:08:11,ORDER,OKTA,,,sleeve=momentum_stocks; SPY closed below its 200-day average,,,sell,8.3534,230.0,50230093-57a5-47e7-8deb-d6379ba63016,pending_new,96791.23
+2026-12-07 14:08:11,ORDER,SNDK,,,sleeve=momentum_stocks; SPY closed below its 200-day average,,,sell,19.8826,94.89,4ae84efe-1c14-4dd3-a538-4af63d66ed1c,pending_new,96791.23
+2026-12-07 14:08:12,SIGNAL_SKIPPED,QQQ,BUY,2026-12-07,sleeve=ibs_etfs; paused: shadow trade,,,,,654.91,,,96791.23
+2026-12-07 14:08:12,SIGNAL_SKIPPED,IWM,BUY,2026-12-07,sleeve=ibs_etfs; paused: shadow trade,,,,,275.1,,,96791.23
+2026-12-07 14:08:12,SIGNAL_SKIPPED,DIA,BUY,2026-12-07,sleeve=ibs_etfs; paused: shadow trade,,,,,507.98,,,96791.23
+2026-12-07 14:08:12,SIGNAL_SKIPPED,XLI,BUY,2026-12-07,sleeve=ibs_etfs; paused: shadow trade,,,,,170.67,,,96791.23
+2026-12-07 14:08:12,SIGNAL_SKIPPED,XLY,BUY,2026-12-07,sleeve=ibs_etfs; paused: shadow trade,,,,,119.95,,,96791.23
+2026-12-07 14:08:12,SIGNAL_SKIPPED,XLU,BUY,2026-12-07,sleeve=ibs_etfs; paused: shadow trade,,,,,44.39,,,96791.23
+2026-12-07 14:08:12,SIGNAL_SKIPPED,XLC,BUY,2026-12-07,sleeve=ibs_etfs; paused: shadow trade,,,,,108.03,,,96791.23
+2026-12-07 14:08:20,AI_DECISION,BLK,BUY,2026-12-07,sleeve=rsi2_stocks; short-term entry signal,APPROVE,"The stock experienced a steady pull-back following recent stabilization, presenting a valid short-term mean-reversion opportunity without extreme single-day volatility.",,4.2291,1144.35,,,96791.23
+2026-12-07 14:08:20,ORDER,BLK,BUY,2026-12-07,sleeve=rsi2_stocks; short-term entry signal,APPROVE,"The stock experienced a steady pull-back following recent stabilization, presenting a valid short-term mean-reversion opportunity without extreme single-day volatility.",buy,4.2291,1144.35,27426e11-1acb-412a-9d29-5a68ea478c8f,pending_new,96791.23
+2026-12-07 14:08:33,AI_DECISION,TEAM,BUY,2026-12-07,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent pullback follows a standard oversold dip without excessive choppiness or an unusual single-day distortion.,,35.4859,136.38,,,96791.23
+2026-12-07 14:08:33,ORDER,TEAM,BUY,2026-12-07,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent pullback follows a standard oversold dip without excessive choppiness or an unusual single-day distortion.,buy,35.4859,136.38,319fc87c-d95d-496f-8e3d-0756db20d445,pending_new,96791.23
+2026-12-07 14:08:48,AI_DECISION,TSCO,BUY,2026-12-07,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The stock shows a clear recent uptrend with a steady multi-day pullback rather than choppy action or an extreme single-day move.,,129.4693,37.38,,,96791.23
+2026-12-07 14:08:48,ORDER,TSCO,BUY,2026-12-07,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The stock shows a clear recent uptrend with a steady multi-day pullback rather than choppy action or an extreme single-day move.,buy,129.4693,37.38,a584952d-9f52-4f34-89d2-19af9b0fb463,pending_new,96791.23
+2026-12-07 14:09:07,AI_DECISION,AON,BUY,2026-12-07,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The stock shows a healthy pullback within an overall uptrend rather than an extreme single-day move or chaotic choppiness.,,14.5365,332.925,,,96791.23
+2026-12-07 14:09:07,ORDER,AON,BUY,2026-12-07,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The stock shows a healthy pullback within an overall uptrend rather than an extreme single-day move or chaotic choppiness.,buy,14.5365,332.925,e9f371e6-264d-439c-a2e6-a0e50ebdcf15,pending_new,96791.23

@@ -1,13 +1,13 @@
 {
   "closed_pl": {
-    "ibs_etfs": -1192.69,
-    "momentum_stocks": -453.79,
+    "ibs_etfs": -1226.93,
+    "momentum_stocks": -557.41,
     "rotation": -347.48,
-    "rsi2_stocks": -673.9
+    "rsi2_stocks": -638.43
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-04"
+    "stock": "2026-12-07"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -94,6 +94,18 @@
       "spread": "wide",
       "symbol": "XLI"
     },
+    "27426e11-1acb-412a-9d29-5a68ea478c8f": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The stock experienced a steady pull-back following recent stabilization, presenting a valid short-term mean-reversion opportunity without extreme single-day volatility.",
+      "day": "2026-12-07",
+      "equity": 96791.23,
+      "placed_utc": "2026-12-07T14:08:20Z",
+      "pre_open": true,
+      "qty": 4.229092,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "BLK"
+    },
     "2a2ca9a2-ddfd-46e2-80f1-1cf893c2c178": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices are volatile but have recovered strongly toward recent highs, with no single extreme final-day move, and past vetoes have cost money.",
@@ -129,6 +141,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "MSFT"
+    },
+    "319fc87c-d95d-496f-8e3d-0756db20d445": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent pullback follows a standard oversold dip without excessive choppiness or an unusual single-day distortion.",
+      "day": "2026-12-07",
+      "equity": 96791.23,
+      "placed_utc": "2026-12-07T14:08:33Z",
+      "pre_open": true,
+      "qty": 35.485859,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "TEAM"
     },
     "31dc6e7f-6d6b-4cf7-8261-bc372af91927": {
       "ai_decision": "APPROVE",
@@ -526,6 +550,18 @@
       "spread": "wide",
       "symbol": "PSX"
     },
+    "a584952d-9f52-4f34-89d2-19af9b0fb463": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The stock shows a clear recent uptrend with a steady multi-day pullback rather than choppy action or an extreme single-day move.",
+      "day": "2026-12-07",
+      "equity": 96791.23,
+      "placed_utc": "2026-12-07T14:08:48Z",
+      "pre_open": true,
+      "qty": 129.469275,
+      "sleeve": "rsi2_stocks",
+      "spread": null,
+      "symbol": "TSCO"
+    },
     "a794ba71-5e71-42cd-833a-a3b59b9b6463": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices dipped and swung for a few weeks but have recovered most of the drop recently, with no single extreme one-day move, so the long-term signal looks acceptable.",
@@ -718,6 +754,18 @@
       "spread": "wide",
       "symbol": "XLP"
     },
+    "e9f371e6-264d-439c-a2e6-a0e50ebdcf15": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The stock shows a healthy pullback within an overall uptrend rather than an extreme single-day move or chaotic choppiness.",
+      "day": "2026-12-07",
+      "equity": 96791.23,
+      "placed_utc": "2026-12-07T14:09:07Z",
+      "pre_open": true,
+      "qty": 14.536491,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "AON"
+    },
     "f4858f85-5f02-4797-b48a-cb0520f8ac71": {
       "ai_decision": "APPROVE",
       "ai_reason": "Price has pulled back steadily over several days after a prior uptrend, with no extreme one-day drop or choppy, trendless action, so the oversold signal looks reasonable.",
@@ -801,55 +849,40 @@
       "sleeve": "rsi2_stocks",
       "stop": 324.8583
     },
-    "ABBV": {
-      "entry_date": "2026-12-02",
+    "AON": {
+      "entry_date": "2026-12-07",
       "sleeve": "rsi2_stocks",
-      "stop": 264.83145
+      "stop": 309.62025
+    },
+    "BLK": {
+      "entry_date": "2026-12-07",
+      "sleeve": "rsi2_stocks",
+      "stop": 1064.2455
     },
     "DBC": {
       "entry_date": "2026-11-11",
       "sleeve": "rotation",
       "stop": 28.5975
     },
-    "HCA": {
-      "entry_date": "2026-12-03",
-      "sleeve": "rsi2_stocks",
-      "stop": 424.9542
-    },
-    "KO": {
-      "entry_date": "2026-12-02",
-      "sleeve": "rsi2_stocks",
-      "stop": 87.4293
-    },
-    "MDT": {
-      "entry_date": "2026-11-25",
-      "sleeve": "rsi2_stocks",
-      "stop": 89.4939
-    },
-    "MRNA": {
-      "entry_date": "2026-12-04",
-      "sleeve": "momentum_stocks",
-      "stop": 228.8358
-    },
     "MSFT": {
       "entry_date": "2026-12-02",
       "sleeve": "rsi2_stocks",
       "stop": 444.2145
     },
-    "OKTA": {
-      "entry_date": "2026-12-04",
-      "sleeve": "momentum_stocks",
-      "stop": 215.7786
-    },
-    "SNDK": {
-      "entry_date": "2026-12-04",
-      "sleeve": "momentum_stocks",
-      "stop": 90.6564
-    },
     "SPY": {
       "entry_date": "2026-12-04",
       "sleeve": "rotation",
       "stop": 684.6567
+    },
+    "TEAM": {
+      "entry_date": "2026-12-07",
+      "sleeve": "rsi2_stocks",
+      "stop": 126.8334
+    },
+    "TSCO": {
+      "entry_date": "2026-12-07",
+      "sleeve": "rsi2_stocks",
+      "stop": 34.7634
     },
     "VNQ": {
       "entry_date": "2026-11-04",
@@ -860,11 +893,6 @@
       "entry_date": "2026-12-03",
       "sleeve": "rsi2_stocks",
       "stop": 117.7566
-    },
-    "XLE": {
-      "entry_date": "2026-12-01",
-      "sleeve": "ibs_etfs",
-      "stop": 57.846
     }
   },
   "rotation": {
