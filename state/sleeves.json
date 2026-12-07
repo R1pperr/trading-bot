@@ -864,10 +864,6 @@
       "sleeve": "rotation",
       "stop": 28.5975
     },
-    "HCA": {
-      "entry_date": "2026-12-03",
-      "sleeve": "rsi2_stocks"
-    },
     "MSFT": {
       "entry_date": "2026-12-02",
       "sleeve": "rsi2_stocks",
