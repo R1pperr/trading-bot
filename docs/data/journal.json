@@ -16,38 +16,6 @@
       "order_id": "cf8fa1f4-cac7-4150-95f0-106e5fb6e328",
       "time": "2026-11-11 14:31:52"
     },
-    "MDT": {
-      "qty": 49.994902,
-      "cost": 4811.3838312810785,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-11-25",
-      "order_id": "8b047e8a-4810-4e89-97ef-1058c44af501",
-      "time": "2026-11-25 14:34:39"
-    },
-    "XLE": {
-      "qty": 77.74336,
-      "cost": 4955.3940298944,
-      "sleeve": "ibs_etfs",
-      "day": "2026-12-01",
-      "order_id": "963b1e8f-9de2-4771-9e90-3b24664d394f",
-      "time": "2026-12-01 14:35:27"
-    },
-    "ABBV": {
-      "qty": 0.264082,
-      "cost": 75.65157054000001,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-02",
-      "order_id": "824876f4-b7a6-4e6c-b1e4-912e01d15608",
-      "time": "2026-12-02 14:31:11"
-    },
-    "KO": {
-      "qty": 51.512541,
-      "cost": 4878.081137600442,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-02",
-      "order_id": "f4858f85-5f02-4797-b48a-cb0520f8ac71",
-      "time": "2026-12-02 14:33:12"
-    },
     "MSFT": {
       "qty": 10.138582,
       "cost": 4800.235612342113,
@@ -88,29 +56,37 @@
       "order_id": "1c5241bb-0aa4-4464-9d6b-0d6106dc90e1",
       "time": "2026-12-04 14:30:25"
     },
-    "SNDK": {
-      "qty": 19.882617,
-      "cost": 1934.3798079300002,
-      "sleeve": "momentum_stocks",
-      "day": "2026-12-04",
-      "order_id": "80ed4bcd-9bc3-4e81-bf57-7f00f3ad8d83",
-      "time": "2026-12-04 14:30:39"
+    "BLK": {
+      "qty": 4.229092,
+      "cost": 4840.195793999999,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-07",
+      "order_id": "27426e11-1acb-412a-9d29-5a68ea478c8f",
+      "time": "2026-12-07 14:30:00"
     },
-    "MRNA": {
-      "qty": 7.876768,
-      "cost": 1966.7047844757121,
-      "sleeve": "momentum_stocks",
-      "day": "2026-12-04",
-      "order_id": "2a2ca9a2-ddfd-46e2-80f1-1cf893c2c178",
-      "time": "2026-12-04 14:32:17"
+    "TEAM": {
+      "qty": 35.485859,
+      "cost": 4932.534401,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-07",
+      "order_id": "319fc87c-d95d-496f-8e3d-0756db20d445",
+      "time": "2026-12-07 14:30:01"
     },
-    "OKTA": {
-      "qty": 8.353407,
-      "cost": 1980.320679113568,
-      "sleeve": "momentum_stocks",
-      "day": "2026-12-04",
-      "order_id": "525964ac-d441-4c08-b202-e3828848783b",
-      "time": "2026-12-04 14:34:35"
+    "AON": {
+      "qty": 14.536491,
+      "cost": 4911.58957908,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-07",
+      "order_id": "e9f371e6-264d-439c-a2e6-a0e50ebdcf15",
+      "time": "2026-12-07 14:30:03"
+    },
+    "TSCO": {
+      "qty": 129.469275,
+      "cost": 4755.40647075,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-07",
+      "order_id": "a584952d-9f52-4f34-89d2-19af9b0fb463",
+      "time": "2026-12-07 14:30:04"
     }
   },
   "seen": [
@@ -245,7 +221,18 @@
     "9b439a0a-8413-4a6b-9038-43e83ed67cba",
     "111d46c6-ea0a-417d-852e-7a7798c8ef4e",
     "525964ac-d441-4c08-b202-e3828848783b",
-    "22e88334-25ac-4998-bbb4-c4023f23f97f"
+    "22e88334-25ac-4998-bbb4-c4023f23f97f",
+    "27426e11-1acb-412a-9d29-5a68ea478c8f",
+    "4ae84efe-1c14-4dd3-a538-4af63d66ed1c",
+    "23a10acb-a2c4-4555-8ff7-28130ccb6277",
+    "ee7155af-cbc5-488a-90cd-4197cd71ee82",
+    "319fc87c-d95d-496f-8e3d-0756db20d445",
+    "1c2c8566-339f-41ce-909e-c0533efa490b",
+    "e9f371e6-264d-439c-a2e6-a0e50ebdcf15",
+    "50230093-57a5-47e7-8deb-d6379ba63016",
+    "843ee932-bbc4-4d7a-a16c-4b6687c50318",
+    "a584952d-9f52-4f34-89d2-19af9b0fb463",
+    "858c957c-2552-4b1a-a8f6-bdcc919c3ef2"
   ],
   "trades": [
     {
@@ -1247,6 +1234,125 @@
       "entry_time": "2026-12-01 14:34:09",
       "exit_time": "2026-12-04 14:34:46",
       "exit_order": "22e88334-25ac-4998-bbb4-c4023f23f97f"
+    },
+    {
+      "symbol": "SNDK",
+      "sleeve": "momentum_stocks",
+      "entry_day": "2026-12-04",
+      "exit_day": "2026-12-07",
+      "days": 3,
+      "qty": 19.882617,
+      "entry": 97.29,
+      "exit": 93.29,
+      "pnl": -79.53,
+      "ret": -0.04111,
+      "stop": false,
+      "entry_order": "80ed4bcd-9bc3-4e81-bf57-7f00f3ad8d83",
+      "entry_time": "2026-12-04 14:30:39",
+      "exit_time": "2026-12-07 14:30:01",
+      "exit_order": "4ae84efe-1c14-4dd3-a538-4af63d66ed1c"
+    },
+    {
+      "symbol": "XLE",
+      "sleeve": "ibs_etfs",
+      "entry_day": "2026-12-01",
+      "exit_day": "2026-12-07",
+      "days": 6,
+      "qty": 77.74336,
+      "entry": 63.7404,
+      "exit": 63.16,
+      "pnl": -45.12,
+      "ret": -0.00911,
+      "stop": false,
+      "entry_order": "963b1e8f-9de2-4771-9e90-3b24664d394f",
+      "entry_time": "2026-12-01 14:35:27",
+      "exit_time": "2026-12-07 14:30:01",
+      "exit_order": "23a10acb-a2c4-4555-8ff7-28130ccb6277"
+    },
+    {
+      "symbol": "KO",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-02",
+      "exit_day": "2026-12-07",
+      "days": 5,
+      "qty": 51.512541,
+      "entry": 94.697,
+      "exit": 96.62,
+      "pnl": 99.06,
+      "ret": 0.02031,
+      "stop": false,
+      "entry_order": "f4858f85-5f02-4797-b48a-cb0520f8ac71",
+      "entry_time": "2026-12-02 14:33:12",
+      "exit_time": "2026-12-07 14:30:01",
+      "exit_order": "ee7155af-cbc5-488a-90cd-4197cd71ee82"
+    },
+    {
+      "symbol": "MDT",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-11-25",
+      "exit_day": "2026-12-07",
+      "days": 12,
+      "qty": 49.994902,
+      "entry": 96.2375,
+      "exit": 94.8,
+      "pnl": -71.87,
+      "ret": -0.01494,
+      "stop": false,
+      "entry_order": "8b047e8a-4810-4e89-97ef-1058c44af501",
+      "entry_time": "2026-11-25 14:34:39",
+      "exit_time": "2026-12-07 14:30:01",
+      "exit_order": "1c2c8566-339f-41ce-909e-c0533efa490b"
+    },
+    {
+      "symbol": "OKTA",
+      "sleeve": "momentum_stocks",
+      "entry_day": "2026-12-04",
+      "exit_day": "2026-12-07",
+      "days": 3,
+      "qty": 8.353407,
+      "entry": 237.0674,
+      "exit": 229.25,
+      "pnl": -65.3,
+      "ret": -0.03298,
+      "stop": false,
+      "entry_order": "525964ac-d441-4c08-b202-e3828848783b",
+      "entry_time": "2026-12-04 14:34:35",
+      "exit_time": "2026-12-07 14:30:03",
+      "exit_order": "50230093-57a5-47e7-8deb-d6379ba63016"
+    },
+    {
+      "symbol": "MRNA",
+      "sleeve": "momentum_stocks",
+      "entry_day": "2026-12-04",
+      "exit_day": "2026-12-07",
+      "days": 3,
+      "qty": 7.876768,
+      "entry": 249.6842,
+      "exit": 246.42,
+      "pnl": -25.71,
+      "ret": -0.01307,
+      "stop": false,
+      "entry_order": "2a2ca9a2-ddfd-46e2-80f1-1cf893c2c178",
+      "entry_time": "2026-12-04 14:32:17",
+      "exit_time": "2026-12-07 14:30:03",
+      "exit_order": "843ee932-bbc4-4d7a-a16c-4b6687c50318"
+    },
+    {
+      "symbol": "ABBV",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-02",
+      "exit_day": "2026-12-07",
+      "days": 5,
+      "qty": 0.264082,
+      "entry": 286.47,
+      "exit": 290.93,
+      "pnl": 1.18,
+      "ret": 0.01557,
+      "stop": false,
+      "entry_order": "824876f4-b7a6-4e6c-b1e4-912e01d15608",
+      "entry_time": "2026-12-02 14:31:11",
+      "exit_time": "2026-12-07 14:31:09",
+      "exit_order": "858c957c-2552-4b1a-a8f6-bdcc919c3ef2"
     }
   ]
 }

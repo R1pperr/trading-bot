@@ -17,9 +17,9 @@
     },
     {
       "sleeve": "ibs_etfs",
-      "trades": 21,
+      "trades": 22,
       "status": "outside",
-      "expectancy": -0.015342,
+      "expectancy": -0.012285,
       "win_rate": 0.5,
       "limits": {
         "expectancy_low": -0.00948,
@@ -29,14 +29,14 @@
         "trades": 957
       },
       "problems": [
-        "average per trade -1.53%, tested range -0.95% to +0.89%"
+        "average per trade -1.23%, tested range -0.95% to +0.89%"
       ]
     },
     {
       "sleeve": "rsi2_stocks",
-      "trades": 33,
+      "trades": 36,
       "status": "ok",
-      "expectancy": 0.0042875000000000005,
+      "expectancy": 0.005701,
       "win_rate": 0.55,
       "limits": {
         "expectancy_low": -0.02297,
@@ -64,7 +64,7 @@
     },
     {
       "sleeve": "momentum_stocks",
-      "trades": 3,
+      "trades": 6,
       "status": "waiting",
       "expectancy": null,
       "win_rate": null,
