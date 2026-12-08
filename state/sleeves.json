@@ -880,6 +880,10 @@
     ]
   },
   "positions": {
+    "AAPL": {
+      "entry_date": "2026-12-04",
+      "sleeve": "rsi2_stocks"
+    },
     "BLK": {
       "entry_date": "2026-12-07",
       "sleeve": "rsi2_stocks",

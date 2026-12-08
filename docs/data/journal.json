@@ -64,21 +64,29 @@
       "order_id": "319fc87c-d95d-496f-8e3d-0756db20d445",
       "time": "2026-12-07 14:30:01"
     },
-    "AON": {
-      "qty": 14.536491,
-      "cost": 4911.58957908,
+    "BNY": {
+      "qty": 33.477129,
+      "cost": 4870.9222695,
       "sleeve": "rsi2_stocks",
-      "day": "2026-12-07",
-      "order_id": "e9f371e6-264d-439c-a2e6-a0e50ebdcf15",
-      "time": "2026-12-07 14:30:03"
+      "day": "2026-12-08",
+      "order_id": "3727c74d-8466-43b9-a787-ba21e6f0460b",
+      "time": "2026-12-08 14:30:00"
     },
-    "TSCO": {
-      "qty": 129.469275,
-      "cost": 4755.40647075,
+    "FERG": {
+      "qty": 1.054439,
+      "cost": 269.96801716999994,
       "sleeve": "rsi2_stocks",
-      "day": "2026-12-07",
-      "order_id": "a584952d-9f52-4f34-89d2-19af9b0fb463",
-      "time": "2026-12-07 14:30:04"
+      "day": "2026-12-08",
+      "order_id": "dc31c7d6-458d-40c3-9142-ad13e823ded2",
+      "time": "2026-12-08 14:30:03"
+    },
+    "XLY": {
+      "qty": 40.975458,
+      "cost": 4794.199555493256,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-08",
+      "order_id": "81798b4c-5a8f-4006-92ca-5f2f799fe526",
+      "time": "2026-12-08 14:30:05"
     }
   },
   "seen": [
@@ -225,7 +233,12 @@
     "843ee932-bbc4-4d7a-a16c-4b6687c50318",
     "a584952d-9f52-4f34-89d2-19af9b0fb463",
     "858c957c-2552-4b1a-a8f6-bdcc919c3ef2",
-    "5d8df03e-95d5-4bef-a27b-3c51e386787c"
+    "5d8df03e-95d5-4bef-a27b-3c51e386787c",
+    "47928b21-9dc5-454d-bbf7-18d991e073fb",
+    "3727c74d-8466-43b9-a787-ba21e6f0460b",
+    "dc31c7d6-458d-40c3-9142-ad13e823ded2",
+    "2af834ed-1d07-4bef-b629-2cb5526ad5e5",
+    "81798b4c-5a8f-4006-92ca-5f2f799fe526"
   ],
   "trades": [
     {
@@ -1363,6 +1376,40 @@
       "entry_time": "2026-12-03 14:30:02",
       "exit_time": "2026-12-07 14:40:00",
       "exit_order": "5d8df03e-95d5-4bef-a27b-3c51e386787c"
+    },
+    {
+      "symbol": "TSCO",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-07",
+      "exit_day": "2026-12-08",
+      "days": 1,
+      "qty": 129.469275,
+      "entry": 36.73,
+      "exit": 34.25,
+      "pnl": -321.08,
+      "ret": -0.06752,
+      "stop": false,
+      "entry_order": "a584952d-9f52-4f34-89d2-19af9b0fb463",
+      "entry_time": "2026-12-07 14:30:04",
+      "exit_time": "2026-12-08 14:30:00",
+      "exit_order": "47928b21-9dc5-454d-bbf7-18d991e073fb"
+    },
+    {
+      "symbol": "AON",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-07",
+      "exit_day": "2026-12-08",
+      "days": 1,
+      "qty": 14.536491,
+      "entry": 337.88,
+      "exit": 335.0,
+      "pnl": -41.87,
+      "ret": -0.00852,
+      "stop": false,
+      "entry_order": "e9f371e6-264d-439c-a2e6-a0e50ebdcf15",
+      "entry_time": "2026-12-07 14:30:03",
+      "exit_time": "2026-12-08 14:30:04",
+      "exit_order": "2af834ed-1d07-4bef-b629-2cb5526ad5e5"
     }
   ]
 }
