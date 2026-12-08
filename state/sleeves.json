@@ -3,11 +3,11 @@
     "ibs_etfs": -1226.93,
     "momentum_stocks": -557.41,
     "rotation": -347.48,
-    "rsi2_stocks": -638.43
+    "rsi2_stocks": -817.07
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-07"
+    "stock": "2026-12-08"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -177,6 +177,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "XOM"
+    },
+    "3727c74d-8466-43b9-a787-ba21e6f0460b": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The stock is experiencing a steady multiday pullback after a recent bounce, presenting a standard oversold entry signal.",
+      "day": "2026-12-08",
+      "equity": 96153.01,
+      "placed_utc": "2026-12-08T14:13:03Z",
+      "pre_open": true,
+      "qty": 33.477129,
+      "sleeve": "rsi2_stocks",
+      "spread": null,
+      "symbol": "BNY"
     },
     "37b30018-6544-4b90-8dac-33575c546319": {
       "ai_decision": "APPROVE",
@@ -357,6 +369,18 @@
       "sleeve": "momentum_stocks",
       "spread": "wide",
       "symbol": "SNDK"
+    },
+    "81798b4c-5a8f-4006-92ca-5f2f799fe526": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent price decline reflects a typical short-term pullback within an overall upward trend, offering a valid oversold entry signal.",
+      "day": "2026-12-08",
+      "equity": 96153.01,
+      "placed_utc": "2026-12-08T14:12:37Z",
+      "pre_open": true,
+      "qty": 40.975458,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "XLY"
     },
     "824876f4-b7a6-4e6c-b1e4-912e01d15608": {
       "ai_decision": "APPROVE",
@@ -706,6 +730,18 @@
       "spread": "wide",
       "symbol": "LLY"
     },
+    "dc31c7d6-458d-40c3-9142-ad13e823ded2": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent mild pullback occurs within a solid upward trend without extreme volatility or excessive choppiness.",
+      "day": "2026-12-08",
+      "equity": 96153.01,
+      "placed_utc": "2026-12-08T14:18:53Z",
+      "pre_open": true,
+      "qty": 1.054439,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "FERG"
+    },
     "df9b7f57-0faf-4702-badc-f4acd794a9a5": {
       "ai_decision": "APPROVE",
       "ai_reason": "The stock is pulling back steadily within an overall uptrend, providing a valid setup for a short-term mean-reversion strategy.",
@@ -844,25 +880,25 @@
     ]
   },
   "positions": {
-    "AAPL": {
-      "entry_date": "2026-12-04",
-      "sleeve": "rsi2_stocks",
-      "stop": 324.8583
-    },
-    "AON": {
-      "entry_date": "2026-12-07",
-      "sleeve": "rsi2_stocks",
-      "stop": 309.62025
-    },
     "BLK": {
       "entry_date": "2026-12-07",
       "sleeve": "rsi2_stocks",
       "stop": 1064.2455
     },
+    "BNY": {
+      "entry_date": "2026-12-08",
+      "sleeve": "rsi2_stocks",
+      "stop": 133.5573
+    },
     "DBC": {
       "entry_date": "2026-11-11",
       "sleeve": "rotation",
       "stop": 28.5975
+    },
+    "FERG": {
+      "entry_date": "2026-12-08",
+      "sleeve": "rsi2_stocks",
+      "stop": 235.6806
     },
     "MSFT": {
       "entry_date": "2026-12-02",
@@ -879,11 +915,6 @@
       "sleeve": "rsi2_stocks",
       "stop": 126.8334
     },
-    "TSCO": {
-      "entry_date": "2026-12-07",
-      "sleeve": "rsi2_stocks",
-      "stop": 34.7634
-    },
     "VNQ": {
       "entry_date": "2026-11-04",
       "sleeve": "rotation",
@@ -893,6 +924,11 @@
       "entry_date": "2026-12-03",
       "sleeve": "rsi2_stocks",
       "stop": 117.7566
+    },
+    "XLY": {
+      "entry_date": "2026-12-08",
+      "sleeve": "rsi2_stocks",
+      "stop": 109.1169
     }
   },
   "rotation": {

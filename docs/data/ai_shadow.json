@@ -13,8 +13,13 @@
     "expectancy_pct": -0.00961,
     "pnl": -2044.27
   },
-  "ai_errors": 5,
+  "ai_errors": 6,
   "latest": [
+    {
+      "time_utc": "2026-12-08 14:11:51",
+      "symbol": "APH",
+      "reason": "The stock exhibits erratic back-and-forth swings with high volatility, indicating a choppy market without a reliable overall trend."
+    },
     {
       "time_utc": "2026-12-04 14:10:56",
       "symbol": "ASX",
@@ -59,11 +64,6 @@
       "time_utc": "2026-12-03 14:19:57",
       "symbol": "ASX",
       "reason": "Prices have swung wildly with several sharp one-day drops and rebounds, and the stock is well below its earlier level, so the long-term strength signal looks unreliable."
-    },
-    {
-      "time_utc": "2026-12-03 14:19:50",
-      "symbol": "DELL",
-      "reason": "Prices have swung wildly with a steep slide and huge one-day jumps, so there is no steady trend and the long-term signal looks unreliable."
     }
   ]
 }
