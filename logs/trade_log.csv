@@ -403,3 +403,4 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-08 14:13:23,AI_DECISION,JHX,BUY,2026-12-08,sleeve=rsi2_stocks; short-term entry signal,VETO,"AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",,9.8695,27.075,,,96153.01
 2026-12-08 14:18:53,AI_DECISION,FERG,BUY,2026-12-08,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent mild pullback occurs within a solid upward trend without extreme volatility or excessive choppiness.,,1.0544,253.42,,,96153.01
 2026-12-08 14:18:53,ORDER,FERG,BUY,2026-12-08,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent mild pullback occurs within a solid upward trend without extreme volatility or excessive choppiness.,buy,1.0544,253.42,dc31c7d6-458d-40c3-9142-ad13e823ded2,pending_new,96153.01
+2026-12-08 21:17:22,DAILY_SUMMARY,,,,,,,,,,,,
