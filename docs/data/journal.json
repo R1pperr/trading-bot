@@ -16,22 +16,6 @@
       "order_id": "cf8fa1f4-cac7-4150-95f0-106e5fb6e328",
       "time": "2026-11-11 14:31:52"
     },
-    "MSFT": {
-      "qty": 10.138582,
-      "cost": 4800.235612342113,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-02",
-      "order_id": "2c57a8d0-811b-43a0-86fe-a20d647b1b3a",
-      "time": "2026-12-02 14:33:59"
-    },
-    "WMT": {
-      "qty": 38.104012,
-      "cost": 4768.33606168,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-03",
-      "order_id": "500e9218-8325-432e-b073-11b04b579956",
-      "time": "2026-12-03 14:30:04"
-    },
     "SPY": {
       "qty": 6.581716,
       "cost": 4825.84580552,
@@ -48,30 +32,6 @@
       "order_id": "27426e11-1acb-412a-9d29-5a68ea478c8f",
       "time": "2026-12-07 14:30:00"
     },
-    "TEAM": {
-      "qty": 35.485859,
-      "cost": 4932.534401,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-07",
-      "order_id": "319fc87c-d95d-496f-8e3d-0756db20d445",
-      "time": "2026-12-07 14:30:01"
-    },
-    "BNY": {
-      "qty": 33.477129,
-      "cost": 4870.9222695,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-08",
-      "order_id": "3727c74d-8466-43b9-a787-ba21e6f0460b",
-      "time": "2026-12-08 14:30:00"
-    },
-    "FERG": {
-      "qty": 1.054439,
-      "cost": 269.96801716999994,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-08",
-      "order_id": "dc31c7d6-458d-40c3-9142-ad13e823ded2",
-      "time": "2026-12-08 14:30:03"
-    },
     "XLY": {
       "qty": 40.975458,
       "cost": 4794.199555493256,
@@ -79,6 +39,46 @@
       "day": "2026-12-08",
       "order_id": "81798b4c-5a8f-4006-92ca-5f2f799fe526",
       "time": "2026-12-08 14:30:05"
+    },
+    "XBI": {
+      "qty": 30.480065,
+      "cost": 4844.5015311,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-09",
+      "order_id": "f35d3750-a115-4ec4-b552-3b0dbdd9558f",
+      "time": "2026-12-09 14:30:00"
+    },
+    "XEL": {
+      "qty": 0.337084,
+      "cost": 26.80829052,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-09",
+      "order_id": "21826641-1fed-4b1b-af07-7aaa397b5024",
+      "time": "2026-12-09 14:30:01"
+    },
+    "SBUX": {
+      "qty": 44.365023,
+      "cost": 4828.24545309,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-09",
+      "order_id": "347645b7-5842-4108-a870-08558f418d2a",
+      "time": "2026-12-09 14:30:02"
+    },
+    "UNP": {
+      "qty": 16.377611,
+      "cost": 4842.8595727,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-09",
+      "order_id": "690dc8b6-498a-495f-94a1-75b4ccbcd768",
+      "time": "2026-12-09 14:30:02"
+    },
+    "LOW": {
+      "qty": 20.907687,
+      "cost": 4851.2106146099995,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-09",
+      "order_id": "26cdd4de-8f9f-40a6-a43d-9fbf41737ef4",
+      "time": "2026-12-09 14:30:06"
     }
   },
   "seen": [
@@ -231,7 +231,17 @@
     "dc31c7d6-458d-40c3-9142-ad13e823ded2",
     "2af834ed-1d07-4bef-b629-2cb5526ad5e5",
     "81798b4c-5a8f-4006-92ca-5f2f799fe526",
-    "824e1bf5-1c4a-46b1-9d78-682e108fce91"
+    "824e1bf5-1c4a-46b1-9d78-682e108fce91",
+    "f35d3750-a115-4ec4-b552-3b0dbdd9558f",
+    "2b70d541-72e8-4738-b09c-6989f6c80526",
+    "21826641-1fed-4b1b-af07-7aaa397b5024",
+    "4b703045-cda0-4cde-a59a-d4ca970d5be0",
+    "347645b7-5842-4108-a870-08558f418d2a",
+    "690dc8b6-498a-495f-94a1-75b4ccbcd768",
+    "ddb43abd-c2c6-4ab6-bc10-cf24f9adeb78",
+    "7f13f2f6-15f3-4746-865c-37e508107085",
+    "36331230-602d-425c-82c6-d8d301817ea8",
+    "26cdd4de-8f9f-40a6-a43d-9fbf41737ef4"
   ],
   "trades": [
     {
@@ -1420,6 +1430,91 @@
       "entry_time": "2026-12-04 14:30:00",
       "exit_time": "2026-12-08 14:35:00",
       "exit_order": "824e1bf5-1c4a-46b1-9d78-682e108fce91"
+    },
+    {
+      "symbol": "WMT",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-03",
+      "exit_day": "2026-12-09",
+      "days": 6,
+      "qty": 38.104012,
+      "entry": 125.14,
+      "exit": 126.15,
+      "pnl": 38.49,
+      "ret": 0.00807,
+      "stop": false,
+      "entry_order": "500e9218-8325-432e-b073-11b04b579956",
+      "entry_time": "2026-12-03 14:30:04",
+      "exit_time": "2026-12-09 14:30:00",
+      "exit_order": "2b70d541-72e8-4738-b09c-6989f6c80526"
+    },
+    {
+      "symbol": "TEAM",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-07",
+      "exit_day": "2026-12-09",
+      "days": 2,
+      "qty": 35.485859,
+      "entry": 139.0,
+      "exit": 138.06,
+      "pnl": -33.36,
+      "ret": -0.00676,
+      "stop": false,
+      "entry_order": "319fc87c-d95d-496f-8e3d-0756db20d445",
+      "entry_time": "2026-12-07 14:30:01",
+      "exit_time": "2026-12-09 14:30:01",
+      "exit_order": "4b703045-cda0-4cde-a59a-d4ca970d5be0"
+    },
+    {
+      "symbol": "FERG",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-08",
+      "exit_day": "2026-12-09",
+      "days": 1,
+      "qty": 1.054439,
+      "entry": 256.03,
+      "exit": 253.21,
+      "pnl": -2.97,
+      "ret": -0.01101,
+      "stop": false,
+      "entry_order": "dc31c7d6-458d-40c3-9142-ad13e823ded2",
+      "entry_time": "2026-12-08 14:30:03",
+      "exit_time": "2026-12-09 14:30:02",
+      "exit_order": "ddb43abd-c2c6-4ab6-bc10-cf24f9adeb78"
+    },
+    {
+      "symbol": "BNY",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-08",
+      "exit_day": "2026-12-09",
+      "days": 1,
+      "qty": 33.477129,
+      "entry": 145.5,
+      "exit": 145.92,
+      "pnl": 14.06,
+      "ret": 0.00289,
+      "stop": false,
+      "entry_order": "3727c74d-8466-43b9-a787-ba21e6f0460b",
+      "entry_time": "2026-12-08 14:30:00",
+      "exit_time": "2026-12-09 14:30:03",
+      "exit_order": "7f13f2f6-15f3-4746-865c-37e508107085"
+    },
+    {
+      "symbol": "MSFT",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-02",
+      "exit_day": "2026-12-09",
+      "days": 7,
+      "qty": 10.138582,
+      "entry": 473.4622,
+      "exit": 465.1,
+      "pnl": -84.78,
+      "ret": -0.01766,
+      "stop": false,
+      "entry_order": "2c57a8d0-811b-43a0-86fe-a20d647b1b3a",
+      "entry_time": "2026-12-02 14:33:59",
+      "exit_time": "2026-12-09 14:30:04",
+      "exit_order": "36331230-602d-425c-82c6-d8d301817ea8"
     }
   ]
 }
