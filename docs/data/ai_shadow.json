@@ -16,6 +16,11 @@
   "ai_errors": 6,
   "latest": [
     {
+      "time_utc": "2026-12-09 14:16:30",
+      "symbol": "MPC",
+      "reason": "The stock is in a sustained downtrend despite temporary bounces, making a short-term buy signal unreliable."
+    },
+    {
       "time_utc": "2026-12-08 14:11:51",
       "symbol": "APH",
       "reason": "The stock exhibits erratic back-and-forth swings with high volatility, indicating a choppy market without a reliable overall trend."
@@ -59,11 +64,6 @@
       "time_utc": "2026-12-03 14:20:03",
       "symbol": "OKTA",
       "reason": "Prices have been very choppy, with a sharp drop, a big rebound, and repeated large swings both ways, so there is no clear trend to trust."
-    },
-    {
-      "time_utc": "2026-12-03 14:19:57",
-      "symbol": "ASX",
-      "reason": "Prices have swung wildly with several sharp one-day drops and rebounds, and the stock is well below its earlier level, so the long-term strength signal looks unreliable."
     }
   ]
 }

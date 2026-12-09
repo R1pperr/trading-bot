@@ -3,11 +3,11 @@
     "ibs_etfs": -1226.93,
     "momentum_stocks": -557.41,
     "rotation": -347.48,
-    "rsi2_stocks": -817.07
+    "rsi2_stocks": -840.24
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-08"
+    "stock": "2026-12-09"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -70,6 +70,18 @@
       "spread": "normal",
       "symbol": "SPY"
     },
+    "21826641-1fed-4b1b-af07-7aaa397b5024": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent drop is a normal pullback within a gradual uptrend rather than an extreme sudden crash or chaotic movement.",
+      "day": "2026-12-09",
+      "equity": 96298.72,
+      "placed_utc": "2026-12-09T14:17:27Z",
+      "pre_open": true,
+      "qty": 0.337084,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "XEL"
+    },
     "25a41c39-e981-4728-a55f-adf0049b65a6": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices have moved in a narrow range, and the latest jump is sizable but not extreme enough to clearly signal an unreliable setup or a likely reversal.",
@@ -81,6 +93,18 @@
       "sleeve": "rotation",
       "spread": "wide",
       "symbol": "EFA"
+    },
+    "26cdd4de-8f9f-40a6-a43d-9fbf41737ef4": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent two-day decline represents an orderly pullback within an established upward trend rather than an extreme or erratic move.",
+      "day": "2026-12-09",
+      "equity": 96298.72,
+      "placed_utc": "2026-12-09T14:17:07Z",
+      "pre_open": true,
+      "qty": 20.907687,
+      "sleeve": "rsi2_stocks",
+      "spread": null,
+      "symbol": "LOW"
     },
     "27100f9b-dba9-420e-bde7-4f3d34c944d5": {
       "ai_decision": "APPROVE",
@@ -177,6 +201,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "XOM"
+    },
+    "347645b7-5842-4108-a870-08558f418d2a": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The stock shows a steady upward trend, and the recent minor pullback offers a clean entry without extreme volatility.",
+      "day": "2026-12-09",
+      "equity": 96298.72,
+      "placed_utc": "2026-12-09T14:16:47Z",
+      "pre_open": true,
+      "qty": 44.365023,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "SBUX"
     },
     "3727c74d-8466-43b9-a787-ba21e6f0460b": {
       "ai_decision": "APPROVE",
@@ -333,6 +369,18 @@
       "sleeve": "ibs_etfs",
       "spread": null,
       "symbol": "XLRE"
+    },
+    "690dc8b6-498a-495f-94a1-75b4ccbcd768": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent price pullback represents a routine short-term dip within a trading range rather than an extreme breakdown.",
+      "day": "2026-12-09",
+      "equity": 96298.72,
+      "placed_utc": "2026-12-09T14:16:11Z",
+      "pre_open": true,
+      "qty": 16.377611,
+      "sleeve": "rsi2_stocks",
+      "spread": null,
+      "symbol": "UNP"
     },
     "69a6abf9-cacf-4b48-adaf-25533dc47f6b": {
       "ai_decision": "APPROVE",
@@ -802,6 +850,18 @@
       "spread": "wide",
       "symbol": "AON"
     },
+    "f35d3750-a115-4ec4-b552-3b0dbdd9558f": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent pullback follows a strong upward trend, offering a standard oversold dip-buying opportunity.",
+      "day": "2026-12-09",
+      "equity": 96298.72,
+      "placed_utc": "2026-12-09T14:15:47Z",
+      "pre_open": true,
+      "qty": 30.480065,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "XBI"
+    },
     "f4858f85-5f02-4797-b48a-cb0520f8ac71": {
       "ai_decision": "APPROVE",
       "ai_reason": "Price has pulled back steadily over several days after a prior uptrend, with no extreme one-day drop or choppy, trendless action, so the oversold signal looks reasonable.",
@@ -885,45 +945,45 @@
       "sleeve": "rsi2_stocks",
       "stop": 1064.2455
     },
-    "BNY": {
-      "entry_date": "2026-12-08",
-      "sleeve": "rsi2_stocks",
-      "stop": 133.5573
-    },
     "DBC": {
       "entry_date": "2026-11-11",
       "sleeve": "rotation",
       "stop": 28.5975
     },
-    "FERG": {
-      "entry_date": "2026-12-08",
+    "LOW": {
+      "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
-      "stop": 235.6806
+      "stop": 214.17435
     },
-    "MSFT": {
-      "entry_date": "2026-12-02",
+    "SBUX": {
+      "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
-      "stop": 444.2145
+      "stop": 100.9329
     },
     "SPY": {
       "entry_date": "2026-12-04",
       "sleeve": "rotation",
       "stop": 684.6567
     },
-    "TEAM": {
-      "entry_date": "2026-12-07",
+    "UNP": {
+      "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
-      "stop": 126.8334
+      "stop": 273.41535
     },
     "VNQ": {
       "entry_date": "2026-11-04",
       "sleeve": "rotation",
       "stop": 90.61455
     },
-    "WMT": {
-      "entry_date": "2026-12-03",
+    "XBI": {
+      "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
-      "stop": 117.7566
+      "stop": 146.9121
+    },
+    "XEL": {
+      "entry_date": "2026-12-09",
+      "sleeve": "rsi2_stocks",
+      "stop": 74.1768
     },
     "XLY": {
       "entry_date": "2026-12-08",
