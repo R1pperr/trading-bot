@@ -10,7 +10,7 @@
       "name": "turn_of_month",
       "horizon": "SHORT",
       "market": "stock",
-      "allocation": 0.3,
+      "allocation": 0.2,
       "enabled": true,
       "positions": 0,
       "value": 0,
@@ -21,7 +21,7 @@
       "name": "ibs_etfs",
       "horizon": "SHORT",
       "market": "stock",
-      "allocation": 0.0,
+      "allocation": 0.2,
       "enabled": true,
       "positions": 0,
       "value": 0,
@@ -32,12 +32,12 @@
       "name": "rsi2_stocks",
       "horizon": "SHORT",
       "market": "stock",
-      "allocation": 0.3,
+      "allocation": 0.2,
       "enabled": true,
-      "positions": 7,
-      "value": 29024.21,
-      "open_pl": -3.81,
-      "closed_pl": -840.24
+      "positions": 6,
+      "value": 24054.55,
+      "open_pl": -133.27,
+      "closed_pl": -920.17
     },
     {
       "name": "rotation",
@@ -46,8 +46,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 3,
-      "value": 14485.73,
-      "open_pl": -281.75,
+      "value": 14244.55,
+      "open_pl": -522.93,
       "closed_pl": -347.48
     },
     {
