@@ -34,9 +34,9 @@
     },
     {
       "sleeve": "rsi2_stocks",
-      "trades": 45,
+      "trades": 46,
       "status": "ok",
-      "expectancy": 0.0010570000000000002,
+      "expectancy": 0.00017900000000000023,
       "win_rate": 0.55,
       "limits": {
         "expectancy_low": -0.02297,
