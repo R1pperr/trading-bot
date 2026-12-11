@@ -424,3 +424,23 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-09 21:16:59,DAILY_SUMMARY,,,,,,,,,,,,
 2026-12-10 14:14:14,ORDER,BLK,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,4.2291,1125.6,da588494-b79b-4fd0-ae28-e9284fd8b8a5,pending_new,95900.14
 2026-12-10 21:11:34,DAILY_SUMMARY,,,,,,,,,,,,
+2026-12-11 14:09:03,ORDER,XEL,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,0.3371,78.19,e0b9f6f0-c075-4e3d-96d0-e9a81364528c,pending_new,95481.82
+2026-12-11 14:09:03,ORDER,XLY,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,40.9755,115.05,84da39f2-fa89-4c17-bbbb-b6d5404ca915,pending_new,95481.82
+2026-12-11 14:09:03,SIGNAL_SKIPPED,QQQ,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,632.55,,,95481.82
+2026-12-11 14:09:03,SIGNAL_SKIPPED,IWM,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,264.175,,,95481.82
+2026-12-11 14:09:03,SIGNAL_SKIPPED,DIA,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,491.71,,,95481.82
+2026-12-11 14:09:03,SIGNAL_SKIPPED,XLF,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,54.69,,,95481.82
+2026-12-11 14:09:03,SIGNAL_SKIPPED,XLK,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,153.98,,,95481.82
+2026-12-11 14:09:04,SIGNAL_SKIPPED,XLE,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,61.79,,,95481.82
+2026-12-11 14:09:04,SIGNAL_SKIPPED,XLV,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,179.61,,,95481.82
+2026-12-11 14:09:04,SIGNAL_SKIPPED,XLI,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,162.45,,,95481.82
+2026-12-11 14:09:04,SIGNAL_SKIPPED,XLU,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,42.89,,,95481.82
+2026-12-11 14:09:04,SIGNAL_SKIPPED,XLB,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,49.76,,,95481.82
+2026-12-11 14:09:04,SIGNAL_SKIPPED,XLRE,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,43.38,,,95481.82
+2026-12-11 14:09:04,SIGNAL_SKIPPED,XLC,BUY,2026-12-11,sleeve=ibs_etfs; paused: shadow trade,,,,,109.52,,,95481.82
+2026-12-11 14:10:44,AI_DECISION,LLY,BUY,2026-12-11,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The steady two-day pullback provides a textbook mean-reversion entry within the prevailing trading range.,,3.4858,1369.57,,,95481.82
+2026-12-11 14:10:44,ORDER,LLY,BUY,2026-12-11,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The steady two-day pullback provides a textbook mean-reversion entry within the prevailing trading range.,buy,3.4858,1369.57,f6b231ea-bd2a-434e-b716-54f92437aa62,pending_new,95481.82
+2026-12-11 14:11:44,AI_DECISION,WMT,BUY,2026-12-11,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent gradual pullback represents a standard oversold dip rather than erratic price action or an extreme collapse.,,38.3061,124.63,,,95481.82
+2026-12-11 14:11:44,ORDER,WMT,BUY,2026-12-11,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent gradual pullback represents a standard oversold dip rather than erratic price action or an extreme collapse.,buy,38.3061,124.63,d1e7de51-e1df-4d24-b2fa-7a53def03a0f,pending_new,95481.82
+2026-12-11 14:13:06,AI_DECISION,BRK.B,BUY,2026-12-11,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent decline is an orderly pullback within an overall uptrend rather than an erratic or extreme breakdown.,,0.2089,563.84,,,95481.82
+2026-12-11 14:13:06,ORDER,BRK.B,BUY,2026-12-11,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent decline is an orderly pullback within an overall uptrend rather than an erratic or extreme breakdown.,buy,0.2089,563.84,4d77c1b7-4b7d-4300-8395-af29ff70e6c6,pending_new,95481.82

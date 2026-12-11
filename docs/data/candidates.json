@@ -6,79 +6,121 @@
     "candidates": []
   },
   "stock": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "scanned": 497,
-    "found": 18,
+    "found": 90,
     "candidates": [
       {
         "rank": 1,
-        "symbol": "KDP",
-        "sleeve": "rsi2_stocks",
+        "symbol": "QQQ",
+        "sleeve": "ibs_etfs",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-10",
+        "signal_date": "2026-12-11",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "no room left in this sleeve, or not enough cash"
+        "note": "sleeve paused: it runs in shadow until its results recover"
       },
       {
         "rank": 2,
-        "symbol": "SO",
-        "sleeve": "rsi2_stocks",
+        "symbol": "IWM",
+        "sleeve": "ibs_etfs",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-10",
+        "signal_date": "2026-12-11",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "no room left in this sleeve, or not enough cash"
+        "note": "sleeve paused: it runs in shadow until its results recover"
       },
       {
         "rank": 3,
-        "symbol": "DUK",
-        "sleeve": "rsi2_stocks",
+        "symbol": "DIA",
+        "sleeve": "ibs_etfs",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-10",
+        "signal_date": "2026-12-11",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "no room left in this sleeve, or not enough cash"
+        "note": "sleeve paused: it runs in shadow until its results recover"
       },
       {
         "rank": 4,
-        "symbol": "UPS",
-        "sleeve": "rsi2_stocks",
+        "symbol": "XLF",
+        "sleeve": "ibs_etfs",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-10",
+        "signal_date": "2026-12-11",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "no room left in this sleeve, or not enough cash"
+        "note": "sleeve paused: it runs in shadow until its results recover"
       },
       {
         "rank": 5,
-        "symbol": "CSX",
-        "sleeve": "rsi2_stocks",
+        "symbol": "XLK",
+        "sleeve": "ibs_etfs",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-10",
+        "signal_date": "2026-12-11",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "no room left in this sleeve, or not enough cash"
+        "note": "sleeve paused: it runs in shadow until its results recover"
+      },
+      {
+        "rank": 6,
+        "symbol": "LLY",
+        "sleeve": "rsi2_stocks",
+        "action": "BUY",
+        "reason": "short-term entry signal",
+        "trend": "",
+        "signal_date": "2026-12-11",
+        "name": "",
+        "status": "ordered",
+        "ai_decision": "APPROVE",
+        "ai_reason": "The steady two-day pullback provides a textbook mean-reversion entry within the prevailing trading range.",
+        "note": ""
+      },
+      {
+        "rank": 7,
+        "symbol": "WMT",
+        "sleeve": "rsi2_stocks",
+        "action": "BUY",
+        "reason": "short-term entry signal",
+        "trend": "",
+        "signal_date": "2026-12-11",
+        "name": "",
+        "status": "ordered",
+        "ai_decision": "APPROVE",
+        "ai_reason": "The recent gradual pullback represents a standard oversold dip rather than erratic price action or an extreme collapse.",
+        "note": ""
+      },
+      {
+        "rank": 8,
+        "symbol": "BRK.B",
+        "sleeve": "rsi2_stocks",
+        "action": "BUY",
+        "reason": "short-term entry signal",
+        "trend": "",
+        "signal_date": "2026-12-11",
+        "name": "",
+        "status": "ordered",
+        "ai_decision": "APPROVE",
+        "ai_reason": "The recent decline is an orderly pullback within an overall uptrend rather than an erratic or extreme breakdown.",
+        "note": ""
       }
     ]
   }

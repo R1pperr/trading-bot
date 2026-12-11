@@ -3,11 +3,11 @@
     "ibs_etfs": -1226.93,
     "momentum_stocks": -557.41,
     "rotation": -347.48,
-    "rsi2_stocks": -920.17
+    "rsi2_stocks": -1000.59
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-10"
+    "stock": "2026-12-11"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -309,6 +309,18 @@
       "sleeve": "ibs_etfs",
       "spread": "wide",
       "symbol": "XLB"
+    },
+    "4d77c1b7-4b7d-4300-8395-af29ff70e6c6": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent decline is an orderly pullback within an overall uptrend rather than an erratic or extreme breakdown.",
+      "day": "2026-12-11",
+      "equity": 95481.82,
+      "placed_utc": "2026-12-11T14:13:06Z",
+      "pre_open": true,
+      "qty": 0.208915,
+      "sleeve": "rsi2_stocks",
+      "spread": null,
+      "symbol": "BRK.B"
     },
     "500e9218-8325-432e-b073-11b04b579956": {
       "ai_decision": "APPROVE",
@@ -742,6 +754,18 @@
       "spread": "wide",
       "symbol": "CVX"
     },
+    "d1e7de51-e1df-4d24-b2fa-7a53def03a0f": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent gradual pullback represents a standard oversold dip rather than erratic price action or an extreme collapse.",
+      "day": "2026-12-11",
+      "equity": 95481.82,
+      "placed_utc": "2026-12-11T14:11:45Z",
+      "pre_open": true,
+      "qty": 38.306114,
+      "sleeve": "rsi2_stocks",
+      "spread": null,
+      "symbol": "WMT"
+    },
     "d37731a1-7168-4f3b-b4e3-877af6c011e4": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices show a steady uptrend with a modest pullback on the last day; no extreme move or choppiness makes the dip-buy signal clearly unreliable.",
@@ -898,6 +922,18 @@
       "spread": "wide",
       "symbol": "TSLA"
     },
+    "f6b231ea-bd2a-434e-b716-54f92437aa62": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The steady two-day pullback provides a textbook mean-reversion entry within the prevailing trading range.",
+      "day": "2026-12-11",
+      "equity": 95481.82,
+      "placed_utc": "2026-12-11T14:10:44Z",
+      "pre_open": true,
+      "qty": 3.485832,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "LLY"
+    },
     "fbc4f796-301c-4e47-8dbf-98dd66b5437b": {
       "ai_decision": "APPROVE",
       "ai_reason": "Recent prices show a sharp but not extreme pullback after a strong rally, with no single-day collapse or directionless chop, so the oversold signal looks usable.",
@@ -940,10 +976,20 @@
     ]
   },
   "positions": {
+    "BRK.B": {
+      "entry_date": "2026-12-11",
+      "sleeve": "rsi2_stocks",
+      "stop": 524.3712
+    },
     "DBC": {
       "entry_date": "2026-11-11",
       "sleeve": "rotation",
       "stop": 28.5975
+    },
+    "LLY": {
+      "entry_date": "2026-12-11",
+      "sleeve": "rsi2_stocks",
+      "stop": 1273.7001
     },
     "LOW": {
       "entry_date": "2026-12-09",
@@ -970,20 +1016,15 @@
       "sleeve": "rotation",
       "stop": 90.61455
     },
+    "WMT": {
+      "entry_date": "2026-12-11",
+      "sleeve": "rsi2_stocks",
+      "stop": 115.9059
+    },
     "XBI": {
       "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
       "stop": 146.9121
-    },
-    "XEL": {
-      "entry_date": "2026-12-09",
-      "sleeve": "rsi2_stocks",
-      "stop": 74.1768
-    },
-    "XLY": {
-      "entry_date": "2026-12-08",
-      "sleeve": "rsi2_stocks",
-      "stop": 109.1169
     }
   },
   "rotation": {
