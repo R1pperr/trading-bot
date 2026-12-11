@@ -24,14 +24,6 @@
       "order_id": "1c5241bb-0aa4-4464-9d6b-0d6106dc90e1",
       "time": "2026-12-04 14:30:25"
     },
-    "XLY": {
-      "qty": 40.975458,
-      "cost": 4794.199555493256,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-08",
-      "order_id": "81798b4c-5a8f-4006-92ca-5f2f799fe526",
-      "time": "2026-12-08 14:30:05"
-    },
     "XBI": {
       "qty": 30.480065,
       "cost": 4844.5015311,
@@ -39,14 +31,6 @@
       "day": "2026-12-09",
       "order_id": "f35d3750-a115-4ec4-b552-3b0dbdd9558f",
       "time": "2026-12-09 14:30:00"
-    },
-    "XEL": {
-      "qty": 0.337084,
-      "cost": 26.80829052,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-09",
-      "order_id": "21826641-1fed-4b1b-af07-7aaa397b5024",
-      "time": "2026-12-09 14:30:01"
     },
     "SBUX": {
       "qty": 44.365023,
@@ -71,6 +55,30 @@
       "day": "2026-12-09",
       "order_id": "26cdd4de-8f9f-40a6-a43d-9fbf41737ef4",
       "time": "2026-12-09 14:30:06"
+    },
+    "LLY": {
+      "qty": 3.485832,
+      "cost": 4774.82295696,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-11",
+      "order_id": "f6b231ea-bd2a-434e-b716-54f92437aa62",
+      "time": "2026-12-11 14:30:02"
+    },
+    "WMT": {
+      "qty": 38.306114,
+      "cost": 4795.456912413552,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-11",
+      "order_id": "d1e7de51-e1df-4d24-b2fa-7a53def03a0f",
+      "time": "2026-12-11 14:30:07"
+    },
+    "BRK.B": {
+      "qty": 0.208915,
+      "cost": 117.52095494999999,
+      "sleeve": "rsi2_stocks",
+      "day": "2026-12-11",
+      "order_id": "4d77c1b7-4b7d-4300-8395-af29ff70e6c6",
+      "time": "2026-12-11 14:30:12"
     }
   },
   "seen": [
@@ -234,7 +242,12 @@
     "7f13f2f6-15f3-4746-865c-37e508107085",
     "36331230-602d-425c-82c6-d8d301817ea8",
     "26cdd4de-8f9f-40a6-a43d-9fbf41737ef4",
-    "da588494-b79b-4fd0-ae28-e9284fd8b8a5"
+    "da588494-b79b-4fd0-ae28-e9284fd8b8a5",
+    "f6b231ea-bd2a-434e-b716-54f92437aa62",
+    "e0b9f6f0-c075-4e3d-96d0-e9a81364528c",
+    "84da39f2-fa89-4c17-bbbb-b6d5404ca915",
+    "d1e7de51-e1df-4d24-b2fa-7a53def03a0f",
+    "4d77c1b7-4b7d-4300-8395-af29ff70e6c6"
   ],
   "trades": [
     {
@@ -1525,6 +1538,40 @@
       "entry_time": "2026-12-07 14:30:00",
       "exit_time": "2026-12-10 14:30:02",
       "exit_order": "da588494-b79b-4fd0-ae28-e9284fd8b8a5"
+    },
+    {
+      "symbol": "XEL",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-09",
+      "exit_day": "2026-12-11",
+      "days": 2,
+      "qty": 0.337084,
+      "entry": 79.53,
+      "exit": 78.15,
+      "pnl": -0.47,
+      "ret": -0.01735,
+      "stop": false,
+      "entry_order": "21826641-1fed-4b1b-af07-7aaa397b5024",
+      "entry_time": "2026-12-09 14:30:01",
+      "exit_time": "2026-12-11 14:30:02",
+      "exit_order": "e0b9f6f0-c075-4e3d-96d0-e9a81364528c"
+    },
+    {
+      "symbol": "XLY",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-08",
+      "exit_day": "2026-12-11",
+      "days": 3,
+      "qty": 40.975458,
+      "entry": 117.0017,
+      "exit": 115.22,
+      "pnl": -73.01,
+      "ret": -0.01523,
+      "stop": false,
+      "entry_order": "81798b4c-5a8f-4006-92ca-5f2f799fe526",
+      "entry_time": "2026-12-08 14:30:05",
+      "exit_time": "2026-12-11 14:30:05",
+      "exit_order": "84da39f2-fa89-4c17-bbbb-b6d5404ca915"
     }
   ]
 }
