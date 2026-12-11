@@ -35,8 +35,8 @@
       "allocation": 0.3,
       "enabled": true,
       "positions": 7,
-      "value": 28661.98,
-      "open_pl": -392.64,
+      "value": 28661.9,
+      "open_pl": -392.72,
       "closed_pl": -1000.59
     },
     {
@@ -45,10 +45,10 @@
       "market": "stock",
       "allocation": 0.2,
       "enabled": true,
-      "positions": 3,
-      "value": 14115.29,
-      "open_pl": -652.18,
-      "closed_pl": -347.48
+      "positions": 2,
+      "value": 9504.67,
+      "open_pl": -319.75,
+      "closed_pl": -693.55
     },
     {
       "name": "momentum_stocks",

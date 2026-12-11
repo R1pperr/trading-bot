@@ -1,5 +1,19 @@
 [
   {
+    "time_utc": "2026-12-11 14:57:48",
+    "event": "ORDER",
+    "symbol": "DBC",
+    "asset_class": "stock",
+    "sleeve": "rotation",
+    "side": "sell",
+    "qty": 160.1438,
+    "price": 28.71,
+    "order_status": "filled",
+    "reason": "stop-loss: filled at Alpaca, -7.0% from buy price 30.87",
+    "ai_decision": "",
+    "ai_reason": ""
+  },
+  {
     "time_utc": "2026-12-11 14:13:06",
     "event": "ORDER",
     "symbol": "BRK.B",
@@ -1381,20 +1395,6 @@
     "qty": 9.1089,
     "price": 546.43,
     "order_status": "pending_new",
-    "reason": "RSI(2) exit rule",
-    "ai_decision": "",
-    "ai_reason": ""
-  },
-  {
-    "time_utc": "2026-11-24 14:19:42",
-    "event": "ORDER",
-    "symbol": "AAPL",
-    "asset_class": "stock",
-    "sleeve": "rsi2_stocks",
-    "side": "sell",
-    "qty": 0.2608,
-    "price": 347.7,
-    "order_status": "accepted",
     "reason": "RSI(2) exit rule",
     "ai_decision": "",
     "ai_reason": ""
