@@ -1025,6 +1025,14 @@
       "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
       "stop": 146.9121
+    },
+    "XEL": {
+      "entry_date": "2026-12-09",
+      "sleeve": "rsi2_stocks"
+    },
+    "XLY": {
+      "entry_date": "2026-12-08",
+      "sleeve": "rsi2_stocks"
     }
   },
   "rotation": {
