@@ -5,14 +5,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 0.208915,
     "avg_entry_price": 562.53,
-    "current_price": 560.76,
-    "market_value": 117.151175,
-    "unrealized_pl": -0.36978,
-    "unrealized_pl_pct": -0.00315,
-    "change_today_pct": -0.00495,
+    "current_price": 560.9,
+    "market_value": 117.180424,
+    "unrealized_pl": -0.340531,
+    "unrealized_pl_pct": -0.0029,
+    "change_today_pct": -0.0047,
     "stop_price": 523.15,
     "entry_date": "2026-12-11",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "LLY",
@@ -20,14 +20,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 3.485832,
     "avg_entry_price": 1369.78,
-    "current_price": 1376.565,
-    "market_value": 4798.474327,
-    "unrealized_pl": 23.65137,
-    "unrealized_pl_pct": 0.00495,
-    "change_today_pct": 0.00481,
+    "current_price": 1377.1,
+    "market_value": 4800.339247,
+    "unrealized_pl": 25.51629,
+    "unrealized_pl_pct": 0.00534,
+    "change_today_pct": 0.0052,
     "stop_price": 1273.9,
     "entry_date": "2026-12-11",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "LOW",
@@ -35,14 +35,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 20.907687,
     "avg_entry_price": 232.03,
-    "current_price": 229.1,
-    "market_value": 4789.951092,
-    "unrealized_pl": -61.259523,
-    "unrealized_pl_pct": -0.01263,
-    "change_today_pct": 0.00311,
+    "current_price": 228.63,
+    "market_value": 4780.124479,
+    "unrealized_pl": -71.086136,
+    "unrealized_pl_pct": -0.01465,
+    "change_today_pct": 0.00105,
     "stop_price": 215.79,
     "entry_date": "2026-12-09",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "SBUX",
@@ -50,14 +50,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 44.365023,
     "avg_entry_price": 108.83,
-    "current_price": 102.61,
-    "market_value": 4552.29501,
-    "unrealized_pl": -275.950443,
-    "unrealized_pl_pct": -0.05715,
-    "change_today_pct": -0.01516,
+    "current_price": 102.9454,
+    "market_value": 4567.175039,
+    "unrealized_pl": -261.070414,
+    "unrealized_pl_pct": -0.05407,
+    "change_today_pct": -0.01195,
     "stop_price": 101.21,
     "entry_date": "2026-12-09",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "SPY",
@@ -65,14 +65,14 @@
     "sleeve": "rotation",
     "qty": 6.581716,
     "avg_entry_price": 733.22,
-    "current_price": 706.485,
-    "market_value": 4649.883628,
-    "unrealized_pl": -175.962178,
-    "unrealized_pl_pct": -0.03646,
-    "change_today_pct": 0.00424,
+    "current_price": 706.35,
+    "market_value": 4648.995097,
+    "unrealized_pl": -176.850709,
+    "unrealized_pl_pct": -0.03665,
+    "change_today_pct": 0.00405,
     "stop_price": 681.89,
     "entry_date": "2026-12-04",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "UNP",
@@ -80,14 +80,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 16.377611,
     "avg_entry_price": 295.7,
-    "current_price": 286.61,
-    "market_value": 4693.987089,
-    "unrealized_pl": -148.872484,
-    "unrealized_pl_pct": -0.03074,
-    "change_today_pct": 0.00713,
+    "current_price": 286.6,
+    "market_value": 4693.823313,
+    "unrealized_pl": -149.03626,
+    "unrealized_pl_pct": -0.03077,
+    "change_today_pct": 0.0071,
     "stop_price": 275.0,
     "entry_date": "2026-12-09",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "VNQ",
@@ -95,14 +95,14 @@
     "sleeve": "rotation",
     "qty": 51.288433,
     "avg_entry_price": 97.46,
-    "current_price": 94.97,
-    "market_value": 4870.862482,
-    "unrealized_pl": -127.708198,
-    "unrealized_pl_pct": -0.02555,
-    "change_today_pct": 0.00572,
+    "current_price": 94.86,
+    "market_value": 4865.220754,
+    "unrealized_pl": -133.349926,
+    "unrealized_pl_pct": -0.02668,
+    "change_today_pct": 0.00455,
     "stop_price": 90.64,
     "entry_date": "2026-11-04",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "WMT",
@@ -110,14 +110,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 38.306114,
     "avg_entry_price": 125.187768,
-    "current_price": 124.19,
-    "market_value": 4757.236298,
-    "unrealized_pl": -38.220614,
-    "unrealized_pl_pct": -0.00797,
-    "change_today_pct": -0.00345,
+    "current_price": 124.33,
+    "market_value": 4762.599154,
+    "unrealized_pl": -32.857758,
+    "unrealized_pl_pct": -0.00685,
+    "change_today_pct": -0.00233,
     "stop_price": 116.42,
     "entry_date": "2026-12-11",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "XBI",
@@ -125,13 +125,13 @@
     "sleeve": "rsi2_stocks",
     "qty": 30.480065,
     "avg_entry_price": 158.94,
-    "current_price": 156.265,
-    "market_value": 4762.967357,
-    "unrealized_pl": -81.534174,
-    "unrealized_pl_pct": -0.01683,
-    "change_today_pct": -0.00137,
+    "current_price": 156.35,
+    "market_value": 4765.558163,
+    "unrealized_pl": -78.943368,
+    "unrealized_pl_pct": -0.0163,
+    "change_today_pct": -0.00083,
     "stop_price": 147.81,
     "entry_date": "2026-12-09",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   }
 ]
