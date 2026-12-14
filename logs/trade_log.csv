@@ -446,3 +446,14 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-11 14:13:06,ORDER,BRK.B,BUY,2026-12-11,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent decline is an orderly pullback within an overall uptrend rather than an erratic or extreme breakdown.,buy,0.2089,563.84,4d77c1b7-4b7d-4300-8395-af29ff70e6c6,pending_new,95481.82
 2026-12-11 14:57:48,ORDER,DBC,,,"sleeve=rotation; stop-loss: filled at Alpaca, -7.0% from buy price 30.87",,,sell,160.1438,28.71,e7e639c5-5e7d-4819-8336-4596f3a64814,filled,95404.6
 2026-12-11 21:09:58,DAILY_SUMMARY,,,,,,,,,,,,
+2026-12-14 14:14:04,SIGNAL_SKIPPED,DIA,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,490.16,,,95351.89
+2026-12-14 14:14:04,SIGNAL_SKIPPED,XLF,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,54.3,,,95351.89
+2026-12-14 14:14:04,SIGNAL_SKIPPED,XLE,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,59.23,,,95351.89
+2026-12-14 14:14:04,SIGNAL_SKIPPED,XLV,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,180.15,,,95351.89
+2026-12-14 14:14:04,SIGNAL_SKIPPED,XLY,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,115.27,,,95351.89
+2026-12-14 14:14:04,SIGNAL_SKIPPED,XLP,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,89.29,,,95351.89
+2026-12-14 14:14:04,SIGNAL_SKIPPED,XLU,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,41.8,,,95351.89
+2026-12-14 14:14:04,SIGNAL_SKIPPED,XLB,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,49.85,,,95351.89
+2026-12-14 14:14:04,SIGNAL_SKIPPED,XLRE,BUY,2026-12-14,sleeve=ibs_etfs; paused: shadow trade,,,,,43.56,,,95351.89
+2026-12-14 14:16:49,AI_DECISION,AAPL,BUY,2026-12-14,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent two-day pullback provides a standard oversold entry without signs of extreme volatility or erratic price action.,,0.0511,339.95,,,95351.89
+2026-12-14 14:16:50,ORDER,AAPL,BUY,2026-12-14,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent two-day pullback provides a standard oversold entry without signs of extreme volatility or erratic price action.,buy,0.0511,339.95,e1713ad5-87b4-4a1b-81f1-002e694e83f7,pending_new,95351.89

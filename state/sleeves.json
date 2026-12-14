@@ -7,7 +7,7 @@
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-11"
+    "stock": "2026-12-14"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -838,6 +838,18 @@
       "spread": "normal",
       "symbol": "USO"
     },
+    "e1713ad5-87b4-4a1b-81f1-002e694e83f7": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent two-day pullback provides a standard oversold entry without signs of extreme volatility or erratic price action.",
+      "day": "2026-12-14",
+      "equity": 95351.89,
+      "placed_utc": "2026-12-14T14:16:50Z",
+      "pre_open": true,
+      "qty": 0.051138,
+      "sleeve": "rsi2_stocks",
+      "spread": "normal",
+      "symbol": "AAPL"
+    },
     "e1866fc2-0d04-4ea0-b2ec-9c2034710561": {
       "ai_decision": "APPROVE",
       "ai_reason": "Prices pulled back sharply after a big rally, which fits an oversold dip entry, and no single extreme one-day move or directionless chop stands out.",
@@ -976,6 +988,11 @@
     ]
   },
   "positions": {
+    "AAPL": {
+      "entry_date": "2026-12-14",
+      "sleeve": "rsi2_stocks",
+      "stop": 316.1535
+    },
     "BRK.B": {
       "entry_date": "2026-12-11",
       "sleeve": "rsi2_stocks",

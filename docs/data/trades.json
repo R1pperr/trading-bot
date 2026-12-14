@@ -1,5 +1,19 @@
 [
   {
+    "time_utc": "2026-12-14 14:16:50",
+    "event": "ORDER",
+    "symbol": "AAPL",
+    "asset_class": "stock",
+    "sleeve": "rsi2_stocks",
+    "side": "buy",
+    "qty": 0.0511,
+    "price": 339.95,
+    "order_status": "pending_new",
+    "reason": "short-term entry signal",
+    "ai_decision": "APPROVE",
+    "ai_reason": "The recent two-day pullback provides a standard oversold entry without signs of extreme volatility or erratic price action."
+  },
+  {
     "time_utc": "2026-12-11 14:57:48",
     "event": "ORDER",
     "symbol": "DBC",
@@ -1384,19 +1398,5 @@
     "reason": "short-term entry signal",
     "ai_decision": "APPROVE",
     "ai_reason": "Prices show a steady downtrend with no single extreme one-day reversal-prone spike recently, so the oversold dip-buy signal looks reasonably consistent rather than unreliable."
-  },
-  {
-    "time_utc": "2026-11-24 14:19:42",
-    "event": "ORDER",
-    "symbol": "VRTX",
-    "asset_class": "stock",
-    "sleeve": "rsi2_stocks",
-    "side": "sell",
-    "qty": 9.1089,
-    "price": 546.43,
-    "order_status": "pending_new",
-    "reason": "RSI(2) exit rule",
-    "ai_decision": "",
-    "ai_reason": ""
   }
 ]
