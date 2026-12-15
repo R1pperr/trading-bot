@@ -1,5 +1,33 @@
 [
   {
+    "time_utc": "2026-12-15 14:40:35",
+    "event": "ORDER",
+    "symbol": "CRWD",
+    "asset_class": "stock",
+    "sleeve": "rsi2_stocks",
+    "side": "buy",
+    "qty": 0.8428,
+    "price": 223.29,
+    "order_status": "pending_new",
+    "reason": "short-term entry signal",
+    "ai_decision": "APPROVE",
+    "ai_reason": "The recent pullback is orderly following a prior surge, offering a standard oversold entry without extreme single-day distortion."
+  },
+  {
+    "time_utc": "2026-12-15 14:14:43",
+    "event": "AI_DECISION",
+    "symbol": "COST",
+    "asset_class": "stock",
+    "sleeve": "rsi2_stocks",
+    "side": "buy",
+    "qty": 0.0876,
+    "price": 1037.0,
+    "order_status": "",
+    "reason": "short-term entry signal",
+    "ai_decision": "VETO",
+    "ai_reason": "AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo"
+  },
+  {
     "time_utc": "2026-12-14 14:16:50",
     "event": "ORDER",
     "symbol": "AAPL",
@@ -1370,33 +1398,5 @@
     "reason": "IBS exit rule",
     "ai_decision": "",
     "ai_reason": ""
-  },
-  {
-    "time_utc": "2026-11-25 14:14:43",
-    "event": "ORDER",
-    "symbol": "XLF",
-    "asset_class": "stock",
-    "sleeve": "ibs_etfs",
-    "side": "sell",
-    "qty": 1.0652,
-    "price": 55.69,
-    "order_status": "pending_new",
-    "reason": "IBS exit rule",
-    "ai_decision": "",
-    "ai_reason": ""
-  },
-  {
-    "time_utc": "2026-11-24 14:19:45",
-    "event": "ORDER",
-    "symbol": "VLO",
-    "asset_class": "stock",
-    "sleeve": "rsi2_stocks",
-    "side": "buy",
-    "qty": 14.5509,
-    "price": 329.39,
-    "order_status": "pending_new",
-    "reason": "short-term entry signal",
-    "ai_decision": "APPROVE",
-    "ai_reason": "Prices show a steady downtrend with no single extreme one-day reversal-prone spike recently, so the oversold dip-buy signal looks reasonably consistent rather than unreliable."
   }
 ]

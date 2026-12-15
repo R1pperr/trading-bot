@@ -7,7 +7,7 @@
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-14"
+    "stock": "2026-12-15"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -309,6 +309,18 @@
       "sleeve": "ibs_etfs",
       "spread": "wide",
       "symbol": "XLB"
+    },
+    "4a5971fc-8788-4f8a-a9e1-82289052a5c9": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The recent pullback is orderly following a prior surge, offering a standard oversold entry without extreme single-day distortion.",
+      "day": "2026-12-15",
+      "equity": 95103.64,
+      "placed_utc": "2026-12-15T14:40:35Z",
+      "pre_open": false,
+      "qty": 0.842756,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "CRWD"
     },
     "4d77c1b7-4b7d-4300-8395-af29ff70e6c6": {
       "ai_decision": "APPROVE",
@@ -997,6 +1009,11 @@
       "entry_date": "2026-12-11",
       "sleeve": "rsi2_stocks",
       "stop": 524.3712
+    },
+    "CRWD": {
+      "entry_date": "2026-12-15",
+      "sleeve": "rsi2_stocks",
+      "stop": 207.6597
     },
     "LLY": {
       "entry_date": "2026-12-11",
