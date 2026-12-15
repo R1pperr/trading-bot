@@ -458,3 +458,18 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-14 14:16:49,AI_DECISION,AAPL,BUY,2026-12-14,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent two-day pullback provides a standard oversold entry without signs of extreme volatility or erratic price action.,,0.0511,339.95,,,95351.89
 2026-12-14 14:16:50,ORDER,AAPL,BUY,2026-12-14,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The recent two-day pullback provides a standard oversold entry without signs of extreme volatility or erratic price action.,buy,0.0511,339.95,e1713ad5-87b4-4a1b-81f1-002e694e83f7,pending_new,95351.89
 2026-12-14 21:14:51,DAILY_SUMMARY,,,,,,,,,,,,
+2026-12-15 14:13:55,SIGNAL_SKIPPED,QQQ,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,636.95,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,IWM,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,260.94,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,DIA,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,485.3,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLF,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,53.7,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLK,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,153.87,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLE,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,57.8,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLV,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,178.39,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLI,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,162.08,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLY,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,115.41,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLP,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,89.04,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLB,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,49.095,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLRE,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,43.54,,,95204.06
+2026-12-15 14:13:55,SIGNAL_SKIPPED,XLC,BUY,2026-12-15,sleeve=ibs_etfs; paused: shadow trade,,,,,108.86,,,95204.06
+2026-12-15 14:14:13,AI_DECISION,CRWD,BUY,2026-12-15,sleeve=rsi2_stocks; short-term entry signal,VETO,"AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",,0.3994,227.395,,,95204.06
+2026-12-15 14:14:43,AI_DECISION,COST,BUY,2026-12-15,sleeve=rsi2_stocks; short-term entry signal,VETO,"AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",,0.0876,1037.0,,,95204.06
