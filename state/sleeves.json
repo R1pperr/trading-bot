@@ -3,7 +3,7 @@
     "ibs_etfs": -1226.93,
     "momentum_stocks": -557.41,
     "rotation": -693.55,
-    "rsi2_stocks": -1356.65
+    "rsi2_stocks": -1703.04
   },
   "days": {
     "crypto": "2026-11-02",
@@ -1049,15 +1049,6 @@
       "sleeve": "rsi2_stocks",
       "stop": 1273.7001
     },
-    "LOW": {
-      "entry_date": "2026-12-09",
-      "sleeve": "rsi2_stocks"
-    },
-    "SBUX": {
-      "entry_date": "2026-12-09",
-      "sleeve": "rsi2_stocks",
-      "stop": 100.9329
-    },
     "SPY": {
       "entry_date": "2026-12-04",
       "sleeve": "rotation",
@@ -1110,6 +1101,7 @@
     "7b24f287-59a6-46c1-adde-3a0f28b3cf53",
     "1cfb792b-2c17-4fbe-9103-c1ee67d5cf02",
     "77d23019-9501-43bf-ae82-9f023e2b46bc",
-    "e7e639c5-5e7d-4819-8336-4596f3a64814"
+    "e7e639c5-5e7d-4819-8336-4596f3a64814",
+    "cd41e30c-26de-4fc4-83b6-e5efe345989f"
   ]
 }

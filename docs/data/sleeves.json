@@ -35,9 +35,9 @@
       "allocation": 0.3,
       "enabled": true,
       "positions": 9,
-      "value": 27877.08,
-      "open_pl": -1385.51,
-      "closed_pl": -1356.65
+      "value": 23667.46,
+      "open_pl": -749.8,
+      "closed_pl": -1703.04
     },
     {
       "name": "rotation",
@@ -46,8 +46,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 2,
-      "value": 9393.1,
-      "open_pl": -431.32,
+      "value": 9381.59,
+      "open_pl": -442.83,
       "closed_pl": -693.55
     },
     {
