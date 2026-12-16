@@ -1049,6 +1049,10 @@
       "sleeve": "rsi2_stocks",
       "stop": 1273.7001
     },
+    "LOW": {
+      "entry_date": "2026-12-09",
+      "sleeve": "rsi2_stocks"
+    },
     "SBUX": {
       "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
