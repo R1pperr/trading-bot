@@ -12,7 +12,8 @@
   },
   "rsi2_stocks": {
    "trend_below": "2027-02-03",
-   "liquidity_filter": "2027-03-05"
+   "liquidity_filter": "2027-03-05",
+   "trend_above": "2027-03-10"
   },
   "rotation": {},
   "momentum_stocks": {
@@ -36,9 +37,21 @@
   "stage": "idle"
  },
  "realtime": {
-  "stage": "shadow",
+  "stage": "probation",
   "fix": "trend_below",
-  "since": "2026-11-18",
+  "since": "2026-12-16",
+  "old": {
+   "trend_filter": "off",
+   "vol_filter": false,
+   "time_filter": 0,
+   "gap_filter": false,
+   "liquidity_filter": false,
+   "confirmation": false,
+   "time_exit": false,
+   "trailing_stop": false,
+   "tight_stop": false,
+   "vol_sizing": false
+  },
   "problem": "Loses when SPY is above its 200-day average"
  },
  "ai": {
