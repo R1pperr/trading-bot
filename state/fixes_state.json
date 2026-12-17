@@ -28,7 +28,10 @@
   "stage": "idle"
  },
  "rsi2_stocks": {
-  "stage": "idle"
+  "stage": "shadow",
+  "fix": "time_exit",
+  "since": "2026-12-16",
+  "problem": "Trades held past half the time limit lose"
  },
  "rotation": {
   "stage": "idle"
