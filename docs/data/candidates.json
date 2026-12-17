@@ -6,107 +6,79 @@
     "candidates": []
   },
   "stock": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "scanned": 495,
-    "found": 95,
+    "found": 45,
     "candidates": [
       {
         "rank": 1,
-        "symbol": "QQQ",
-        "sleeve": "ibs_etfs",
+        "symbol": "JNJ",
+        "sleeve": "rsi2_stocks",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-16",
+        "signal_date": "2026-12-17",
         "name": "",
-        "status": "skipped",
-        "ai_decision": "",
-        "ai_reason": "",
-        "note": "sleeve paused: it runs in shadow until its results recover"
+        "status": "ordered",
+        "ai_decision": "APPROVE",
+        "ai_reason": "The steady pullback creates a valid short-term oversold setup without erratic whipsaws or extreme single-day distortions.",
+        "note": ""
       },
       {
         "rank": 2,
-        "symbol": "IWM",
-        "sleeve": "ibs_etfs",
+        "symbol": "KO",
+        "sleeve": "rsi2_stocks",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-16",
+        "signal_date": "2026-12-17",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "sleeve paused: it runs in shadow until its results recover"
+        "note": "no time left in this run for AI questions"
       },
       {
         "rank": 3,
-        "symbol": "DIA",
-        "sleeve": "ibs_etfs",
+        "symbol": "XLP",
+        "sleeve": "rsi2_stocks",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-16",
+        "signal_date": "2026-12-17",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "sleeve paused: it runs in shadow until its results recover"
+        "note": "no time left in this run for AI questions"
       },
       {
         "rank": 4,
-        "symbol": "XLF",
-        "sleeve": "ibs_etfs",
+        "symbol": "HD",
+        "sleeve": "rsi2_stocks",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-16",
+        "signal_date": "2026-12-17",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "sleeve paused: it runs in shadow until its results recover"
+        "note": "no time left in this run for AI questions"
       },
       {
         "rank": 5,
-        "symbol": "XLK",
-        "sleeve": "ibs_etfs",
+        "symbol": "DIS",
+        "sleeve": "rsi2_stocks",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-16",
+        "signal_date": "2026-12-17",
         "name": "",
         "status": "skipped",
         "ai_decision": "",
         "ai_reason": "",
-        "note": "sleeve paused: it runs in shadow until its results recover"
-      },
-      {
-        "rank": 6,
-        "symbol": "COST",
-        "sleeve": "rsi2_stocks",
-        "action": "BUY",
-        "reason": "short-term entry signal",
-        "trend": "",
-        "signal_date": "2026-12-16",
-        "name": "",
-        "status": "ordered",
-        "ai_decision": "APPROVE",
-        "ai_reason": "The stock exhibits a smooth pullback following a sustained upward trend without excessive choppiness or extreme single-day spikes.",
-        "note": ""
-      },
-      {
-        "rank": 7,
-        "symbol": "V",
-        "sleeve": "rsi2_stocks",
-        "action": "BUY",
-        "reason": "short-term entry signal",
-        "trend": "",
-        "signal_date": "2026-12-16",
-        "name": "",
-        "status": "ordered",
-        "ai_decision": "APPROVE",
-        "ai_reason": "The broader upward trend followed by an orderly multi-day pullback provides a reliable mean-reversion entry signal.",
-        "note": ""
+        "note": "no time left in this run for AI questions"
       }
     ]
   }

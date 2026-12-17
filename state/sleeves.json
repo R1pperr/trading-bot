@@ -7,7 +7,7 @@
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-16"
+    "stock": "2026-12-17"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -982,6 +982,18 @@
       "spread": "wide",
       "symbol": "LLY"
     },
+    "f984c553-072c-4e25-adb6-da7703e8af94": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The steady pullback creates a valid short-term oversold setup without erratic whipsaws or extreme single-day distortions.",
+      "day": "2026-12-17",
+      "equity": 94362.7,
+      "placed_utc": "2026-12-17T14:41:14Z",
+      "pre_open": false,
+      "qty": 18.748797,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "JNJ"
+    },
     "fbc4f796-301c-4e47-8dbf-98dd66b5437b": {
       "ai_decision": "APPROVE",
       "ai_reason": "Recent prices show a sharp but not extreme pullback after a strong rally, with no single-day collapse or directionless chop, so the oversold signal looks usable.",
@@ -1038,6 +1050,11 @@
       "entry_date": "2026-12-16",
       "sleeve": "rsi2_stocks",
       "stop": 941.2065
+    },
+    "JNJ": {
+      "entry_date": "2026-12-17",
+      "sleeve": "rsi2_stocks",
+      "stop": 234.0345
     },
     "LLY": {
       "entry_date": "2026-12-11",
