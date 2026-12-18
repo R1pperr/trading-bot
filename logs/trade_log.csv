@@ -515,3 +515,7 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-17 14:41:13,AI_DECISION,JNJ,BUY,2026-12-17,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The steady pullback creates a valid short-term oversold setup without erratic whipsaws or extreme single-day distortions.,,18.7488,251.65,,,94362.7
 2026-12-17 14:41:13,ORDER,JNJ,BUY,2026-12-17,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The steady pullback creates a valid short-term oversold setup without erratic whipsaws or extreme single-day distortions.,buy,18.7488,251.65,f984c553-072c-4e25-adb6-da7703e8af94,pending_new,94362.7
 2026-12-17 21:11:13,DAILY_SUMMARY,,,,,,,,,,,,
+2026-12-18 14:09:22,ORDER,BRK.B,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,0.2089,567.58,8ebe9443-9aea-48b6-8c52-41e1456847f1,pending_new,94671.7
+2026-12-18 14:09:22,ORDER,V,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,0.3813,424.9982,bca0581d-2c04-4361-badc-c0127f85a3d1,pending_new,94671.7
+2026-12-18 14:13:46,AI_DECISION,KO,BUY,2026-12-18,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The steady pullback without extreme single-day swings or chaotic chop supports a standard oversold mean-reversion setup.,,51.0002,92.815,,,94671.7
+2026-12-18 14:13:46,ORDER,KO,BUY,2026-12-18,sleeve=rsi2_stocks; short-term entry signal,APPROVE,The steady pullback without extreme single-day swings or chaotic chop supports a standard oversold mean-reversion setup.,buy,51.0002,92.815,313f0475-b557-4eb9-aaa7-f09841a41078,pending_new,94671.7

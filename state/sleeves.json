@@ -3,11 +3,11 @@
     "ibs_etfs": -1226.93,
     "momentum_stocks": -557.41,
     "rotation": -693.55,
-    "rsi2_stocks": -1676.18
+    "rsi2_stocks": -1671.08
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-17"
+    "stock": "2026-12-18"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -165,6 +165,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "MSFT"
+    },
+    "313f0475-b557-4eb9-aaa7-f09841a41078": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The steady pullback without extreme single-day swings or chaotic chop supports a standard oversold mean-reversion setup.",
+      "day": "2026-12-18",
+      "equity": 94671.7,
+      "placed_utc": "2026-12-18T14:13:46Z",
+      "pre_open": true,
+      "qty": 51.000215,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "KO"
     },
     "319fc87c-d95d-496f-8e3d-0756db20d445": {
       "ai_decision": "APPROVE",
@@ -1041,11 +1053,6 @@
       "sleeve": "rsi2_stocks",
       "stop": 316.1535
     },
-    "BRK.B": {
-      "entry_date": "2026-12-11",
-      "sleeve": "rsi2_stocks",
-      "stop": 524.3712
-    },
     "COST": {
       "entry_date": "2026-12-16",
       "sleeve": "rsi2_stocks",
@@ -1055,6 +1062,11 @@
       "entry_date": "2026-12-17",
       "sleeve": "rsi2_stocks",
       "stop": 234.0345
+    },
+    "KO": {
+      "entry_date": "2026-12-18",
+      "sleeve": "rsi2_stocks",
+      "stop": 86.31795
     },
     "LLY": {
       "entry_date": "2026-12-11",
@@ -1070,11 +1082,6 @@
       "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
       "stop": 273.41535
-    },
-    "V": {
-      "entry_date": "2026-12-16",
-      "sleeve": "rsi2_stocks",
-      "stop": 387.87045
     },
     "VNQ": {
       "entry_date": "2026-11-04",
