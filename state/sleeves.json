@@ -1053,6 +1053,10 @@
       "sleeve": "rsi2_stocks",
       "stop": 316.1535
     },
+    "BRK.B": {
+      "entry_date": "2026-12-11",
+      "sleeve": "rsi2_stocks"
+    },
     "COST": {
       "entry_date": "2026-12-16",
       "sleeve": "rsi2_stocks",
@@ -1082,6 +1086,10 @@
       "entry_date": "2026-12-09",
       "sleeve": "rsi2_stocks",
       "stop": 273.41535
+    },
+    "V": {
+      "entry_date": "2026-12-16",
+      "sleeve": "rsi2_stocks"
     },
     "VNQ": {
       "entry_date": "2026-11-04",
