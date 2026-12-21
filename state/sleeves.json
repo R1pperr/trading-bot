@@ -3,7 +3,7 @@
     "ibs_etfs": -1226.93,
     "momentum_stocks": -557.41,
     "rotation": -693.55,
-    "rsi2_stocks": -1671.08
+    "rsi2_stocks": -1842.69
   },
   "days": {
     "crypto": "2026-11-02",
@@ -441,6 +441,18 @@
       "sleeve": "ibs_etfs",
       "spread": null,
       "symbol": "XLE"
+    },
+    "73ddeae9-98e3-48a1-96d8-c26d9777781a": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The stock experienced a standard pullback following a solid upward trend, with no extreme single-day moves or chaotic price action.",
+      "day": "2026-12-21",
+      "equity": 94947.02,
+      "placed_utc": "2026-12-21T14:14:14Z",
+      "pre_open": true,
+      "qty": 113.899976,
+      "sleeve": "rsi2_stocks",
+      "spread": "wide",
+      "symbol": "ROIV"
     },
     "7ada2952-3a0e-4784-b2e9-706b5fa76785": {
       "ai_decision": "APPROVE",
@@ -1048,50 +1060,30 @@
     ]
   },
   "positions": {
-    "AAPL": {
-      "entry_date": "2026-12-14",
-      "sleeve": "rsi2_stocks",
-      "stop": 316.1535
-    },
-    "COST": {
-      "entry_date": "2026-12-16",
-      "sleeve": "rsi2_stocks",
-      "stop": 941.2065
-    },
     "JNJ": {
       "entry_date": "2026-12-17",
       "sleeve": "rsi2_stocks",
       "stop": 234.0345
-    },
-    "KO": {
-      "entry_date": "2026-12-18",
-      "sleeve": "rsi2_stocks",
-      "stop": 86.31795
     },
     "LLY": {
       "entry_date": "2026-12-11",
       "sleeve": "rsi2_stocks",
       "stop": 1273.7001
     },
+    "ROIV": {
+      "entry_date": "2026-12-21",
+      "sleeve": "rsi2_stocks",
+      "stop": 38.7624
+    },
     "SPY": {
       "entry_date": "2026-12-04",
       "sleeve": "rotation",
       "stop": 684.6567
     },
-    "UNP": {
-      "entry_date": "2026-12-09",
-      "sleeve": "rsi2_stocks",
-      "stop": 273.41535
-    },
     "VNQ": {
       "entry_date": "2026-11-04",
       "sleeve": "rotation",
       "stop": 90.61455
-    },
-    "WMT": {
-      "entry_date": "2026-12-11",
-      "sleeve": "rsi2_stocks",
-      "stop": 115.9059
     }
   },
   "rotation": {
