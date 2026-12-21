@@ -1,10 +1,5 @@
 [
   {
-    "time_utc": "2026-12-15T21:53:23Z",
-    "status": "market_closed",
-    "orders": 0
-  },
-  {
     "time_utc": "2026-12-16T14:12:21Z",
     "status": "ok",
     "orders": 3
@@ -597,6 +592,11 @@
   {
     "time_utc": "2026-12-21T20:57:36Z",
     "status": "ok",
+    "orders": 0
+  },
+  {
+    "time_utc": "2026-12-21T21:12:37Z",
+    "status": "market_closed",
     "orders": 0
   }
 ]
