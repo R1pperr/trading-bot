@@ -16,14 +16,6 @@
       "order_id": "1c5241bb-0aa4-4464-9d6b-0d6106dc90e1",
       "time": "2026-12-04 14:30:25"
     },
-    "UNP": {
-      "qty": 16.377611,
-      "cost": 4842.8595727,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-09",
-      "order_id": "690dc8b6-498a-495f-94a1-75b4ccbcd768",
-      "time": "2026-12-09 14:30:02"
-    },
     "LLY": {
       "qty": 3.485832,
       "cost": 4774.82295696,
@@ -31,30 +23,6 @@
       "day": "2026-12-11",
       "order_id": "f6b231ea-bd2a-434e-b716-54f92437aa62",
       "time": "2026-12-11 14:30:02"
-    },
-    "WMT": {
-      "qty": 38.306114,
-      "cost": 4795.456912413552,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-11",
-      "order_id": "d1e7de51-e1df-4d24-b2fa-7a53def03a0f",
-      "time": "2026-12-11 14:30:07"
-    },
-    "AAPL": {
-      "qty": 0.051138,
-      "cost": 17.385385860000003,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-14",
-      "order_id": "e1713ad5-87b4-4a1b-81f1-002e694e83f7",
-      "time": "2026-12-14 14:30:00"
-    },
-    "COST": {
-      "qty": 4.661722,
-      "cost": 4676.120609462459,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-16",
-      "order_id": "3c54969b-2a4c-4fb9-87f6-cb2732a87094",
-      "time": "2026-12-16 14:30:06"
     },
     "JNJ": {
       "qty": 18.748797,
@@ -64,13 +32,13 @@
       "order_id": "f984c553-072c-4e25-adb6-da7703e8af94",
       "time": "2026-12-17 14:41:13"
     },
-    "KO": {
-      "qty": 51.000215,
-      "cost": 4748.630018649999,
+    "ROIV": {
+      "qty": 113.899976,
+      "cost": 4778.1039932,
       "sleeve": "rsi2_stocks",
-      "day": "2026-12-18",
-      "order_id": "313f0475-b557-4eb9-aaa7-f09841a41078",
-      "time": "2026-12-18 14:30:04"
+      "day": "2026-12-21",
+      "order_id": "73ddeae9-98e3-48a1-96d8-c26d9777781a",
+      "time": "2026-12-21 14:30:00"
     }
   },
   "seen": [
@@ -252,7 +220,13 @@
     "f984c553-072c-4e25-adb6-da7703e8af94",
     "bca0581d-2c04-4361-badc-c0127f85a3d1",
     "313f0475-b557-4eb9-aaa7-f09841a41078",
-    "8ebe9443-9aea-48b6-8c52-41e1456847f1"
+    "8ebe9443-9aea-48b6-8c52-41e1456847f1",
+    "73ddeae9-98e3-48a1-96d8-c26d9777781a",
+    "1d5db056-d023-4aa2-8b22-767f44ba53f2",
+    "4436bb01-43c3-4ce8-9cca-9352bedf164c",
+    "5845f034-9884-4341-8950-95e405ba822f",
+    "24ad3687-9e2e-43c7-8a52-9dd39e1b0416",
+    "32232656-ab3a-499a-81d7-15b7063d801d"
   ],
   "trades": [
     {
@@ -1696,6 +1670,91 @@
       "entry_time": "2026-12-11 14:30:12",
       "exit_time": "2026-12-18 14:30:35",
       "exit_order": "8ebe9443-9aea-48b6-8c52-41e1456847f1"
+    },
+    {
+      "symbol": "COST",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-16",
+      "exit_day": "2026-12-21",
+      "days": 5,
+      "qty": 4.661722,
+      "entry": 1003.0887,
+      "exit": 1031.0,
+      "pnl": 130.11,
+      "ret": 0.02783,
+      "stop": false,
+      "entry_order": "3c54969b-2a4c-4fb9-87f6-cb2732a87094",
+      "entry_time": "2026-12-16 14:30:06",
+      "exit_time": "2026-12-21 14:30:00",
+      "exit_order": "1d5db056-d023-4aa2-8b22-767f44ba53f2"
+    },
+    {
+      "symbol": "AAPL",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-14",
+      "exit_day": "2026-12-21",
+      "days": 7,
+      "qty": 0.051138,
+      "entry": 339.97,
+      "exit": 336.28,
+      "pnl": -0.19,
+      "ret": -0.01085,
+      "stop": false,
+      "entry_order": "e1713ad5-87b4-4a1b-81f1-002e694e83f7",
+      "entry_time": "2026-12-14 14:30:00",
+      "exit_time": "2026-12-21 14:30:02",
+      "exit_order": "4436bb01-43c3-4ce8-9cca-9352bedf164c"
+    },
+    {
+      "symbol": "KO",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-18",
+      "exit_day": "2026-12-21",
+      "days": 3,
+      "qty": 51.000215,
+      "entry": 93.11,
+      "exit": 92.95,
+      "pnl": -8.16,
+      "ret": -0.00172,
+      "stop": false,
+      "entry_order": "313f0475-b557-4eb9-aaa7-f09841a41078",
+      "entry_time": "2026-12-18 14:30:04",
+      "exit_time": "2026-12-21 14:30:02",
+      "exit_order": "5845f034-9884-4341-8950-95e405ba822f"
+    },
+    {
+      "symbol": "UNP",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-09",
+      "exit_day": "2026-12-21",
+      "days": 12,
+      "qty": 16.377611,
+      "entry": 295.7,
+      "exit": 280.12,
+      "pnl": -255.16,
+      "ret": -0.05269,
+      "stop": false,
+      "entry_order": "690dc8b6-498a-495f-94a1-75b4ccbcd768",
+      "entry_time": "2026-12-09 14:30:02",
+      "exit_time": "2026-12-21 14:30:04",
+      "exit_order": "24ad3687-9e2e-43c7-8a52-9dd39e1b0416"
+    },
+    {
+      "symbol": "WMT",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-11",
+      "exit_day": "2026-12-21",
+      "days": 10,
+      "qty": 38.306114,
+      "entry": 125.1878,
+      "exit": 121.5582,
+      "pnl": -139.03,
+      "ret": -0.02899,
+      "stop": false,
+      "entry_order": "d1e7de51-e1df-4d24-b2fa-7a53def03a0f",
+      "entry_time": "2026-12-11 14:30:07",
+      "exit_time": "2026-12-21 14:30:06",
+      "exit_order": "32232656-ab3a-499a-81d7-15b7063d801d"
     }
   ]
 }

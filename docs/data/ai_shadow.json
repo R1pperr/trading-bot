@@ -8,13 +8,18 @@
     "pnl": 0.0
   },
   "approved": {
-    "trades": 76,
-    "win_rate": 0.4342,
-    "expectancy_pct": -0.01089,
-    "pnl": -3723.95
+    "trades": 81,
+    "win_rate": 0.4198,
+    "expectancy_pct": -0.01104,
+    "pnl": -3996.38
   },
-  "ai_errors": 8,
+  "ai_errors": 9,
   "latest": [
+    {
+      "time_utc": "2026-12-21 14:13:53",
+      "symbol": "XLRE",
+      "reason": "The recent price action has been choppy and range-bound without establishing a clear trend."
+    },
     {
       "time_utc": "2026-12-09 14:16:30",
       "symbol": "MPC",
@@ -59,11 +64,6 @@
       "time_utc": "2026-12-03 14:20:10",
       "symbol": "LITE",
       "reason": "Prices have swung wildly with repeated large daily drops and rebounds, and the stock fell far from its recent peak, so the long-term signal looks unreliable."
-    },
-    {
-      "time_utc": "2026-12-03 14:20:03",
-      "symbol": "OKTA",
-      "reason": "Prices have been very choppy, with a sharp drop, a big rebound, and repeated large swings both ways, so there is no clear trend to trust."
     }
   ]
 }

@@ -6,79 +6,23 @@
     "candidates": []
   },
   "stock": {
-    "day": "2026-12-18",
+    "day": "2026-12-21",
     "scanned": 495,
-    "found": 24,
+    "found": 6,
     "candidates": [
       {
         "rank": 1,
-        "symbol": "KO",
+        "symbol": "FOXA",
         "sleeve": "rsi2_stocks",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-18",
+        "signal_date": "2026-12-21",
         "name": "",
-        "status": "ordered",
-        "ai_decision": "APPROVE",
-        "ai_reason": "The steady pullback without extreme single-day swings or chaotic chop supports a standard oversold mean-reversion setup.",
+        "status": "vetoed",
+        "ai_decision": "VETO",
+        "ai_reason": "AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",
         "note": ""
-      },
-      {
-        "rank": 2,
-        "symbol": "DIS",
-        "sleeve": "rsi2_stocks",
-        "action": "BUY",
-        "reason": "short-term entry signal",
-        "trend": "",
-        "signal_date": "2026-12-18",
-        "name": "",
-        "status": "skipped",
-        "ai_decision": "",
-        "ai_reason": "",
-        "note": "no time left in this run for AI questions"
-      },
-      {
-        "rank": 3,
-        "symbol": "ACN",
-        "sleeve": "rsi2_stocks",
-        "action": "BUY",
-        "reason": "short-term entry signal",
-        "trend": "",
-        "signal_date": "2026-12-18",
-        "name": "",
-        "status": "skipped",
-        "ai_decision": "",
-        "ai_reason": "",
-        "note": "no time left in this run for AI questions"
-      },
-      {
-        "rank": 4,
-        "symbol": "RTX",
-        "sleeve": "rsi2_stocks",
-        "action": "BUY",
-        "reason": "short-term entry signal",
-        "trend": "",
-        "signal_date": "2026-12-18",
-        "name": "",
-        "status": "skipped",
-        "ai_decision": "",
-        "ai_reason": "",
-        "note": "no time left in this run for AI questions"
-      },
-      {
-        "rank": 5,
-        "symbol": "CMCSA",
-        "sleeve": "rsi2_stocks",
-        "action": "BUY",
-        "reason": "short-term entry signal",
-        "trend": "",
-        "signal_date": "2026-12-18",
-        "name": "",
-        "status": "skipped",
-        "ai_decision": "",
-        "ai_reason": "",
-        "note": "no time left in this run for AI questions"
       }
     ]
   }
