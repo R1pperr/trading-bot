@@ -2,16 +2,16 @@
   {
     "symbol": "JNJ",
     "asset_class": "stock",
-    "sleeve": "rsi2_stocks",
+    "sleeve": "",
     "qty": 18.748797,
     "avg_entry_price": 251.98,
-    "current_price": 254.69,
-    "market_value": 4775.131108,
-    "unrealized_pl": 50.80924,
-    "unrealized_pl_pct": 0.01075,
-    "change_today_pct": 0.00228,
+    "current_price": 257.5,
+    "market_value": 4827.815228,
+    "unrealized_pl": 103.49336,
+    "unrealized_pl_pct": 0.02191,
+    "change_today_pct": 0.01207,
     "stop_price": 234.34,
-    "entry_date": "2026-12-17",
+    "entry_date": "",
     "stop_at_alpaca": false
   },
   {
@@ -20,14 +20,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 3.485832,
     "avg_entry_price": 1369.78,
-    "current_price": 1315.5,
-    "market_value": 4585.611996,
-    "unrealized_pl": -189.210961,
-    "unrealized_pl_pct": -0.03963,
-    "change_today_pct": 0.00038,
+    "current_price": 1328.0,
+    "market_value": 4629.184896,
+    "unrealized_pl": -145.638061,
+    "unrealized_pl_pct": -0.0305,
+    "change_today_pct": 0.01029,
     "stop_price": 1273.9,
     "entry_date": "2026-12-11",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "ROIV",
@@ -35,14 +35,14 @@
     "sleeve": "rsi2_stocks",
     "qty": 113.899976,
     "avg_entry_price": 41.95,
-    "current_price": 41.9,
-    "market_value": 4772.408994,
-    "unrealized_pl": -5.694999,
-    "unrealized_pl_pct": -0.00119,
-    "change_today_pct": 0.00528,
+    "current_price": 42.03,
+    "market_value": 4787.215991,
+    "unrealized_pl": 9.111998,
+    "unrealized_pl_pct": 0.00191,
+    "change_today_pct": 0.00071,
     "stop_price": 39.01,
     "entry_date": "2026-12-21",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "SPY",
@@ -50,14 +50,14 @@
     "sleeve": "rotation",
     "qty": 6.581716,
     "avg_entry_price": 733.22,
-    "current_price": 731.66,
-    "market_value": 4815.578329,
-    "unrealized_pl": -10.267477,
-    "unrealized_pl_pct": -0.00213,
-    "change_today_pct": 0.00587,
+    "current_price": 728.62,
+    "market_value": 4795.569912,
+    "unrealized_pl": -30.275894,
+    "unrealized_pl_pct": -0.00627,
+    "change_today_pct": -0.00391,
     "stop_price": 681.89,
     "entry_date": "2026-12-04",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "VNQ",
@@ -69,9 +69,9 @@
     "market_value": 4894.968046,
     "unrealized_pl": -103.602634,
     "unrealized_pl_pct": -0.02073,
-    "change_today_pct": -0.00542,
+    "change_today_pct": 0.0,
     "stop_price": 90.64,
     "entry_date": "2026-11-04",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   }
 ]
