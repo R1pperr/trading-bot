@@ -1060,6 +1060,10 @@
     ]
   },
   "positions": {
+    "JNJ": {
+      "entry_date": "2026-12-17",
+      "sleeve": "rsi2_stocks"
+    },
     "LLY": {
       "entry_date": "2026-12-11",
       "sleeve": "rsi2_stocks",
