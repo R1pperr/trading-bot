@@ -16,21 +16,13 @@
       "order_id": "1c5241bb-0aa4-4464-9d6b-0d6106dc90e1",
       "time": "2026-12-04 14:30:25"
     },
-    "LLY": {
-      "qty": 3.485832,
-      "cost": 4774.82295696,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-11",
-      "order_id": "f6b231ea-bd2a-434e-b716-54f92437aa62",
-      "time": "2026-12-11 14:30:02"
-    },
-    "ROIV": {
-      "qty": 113.899976,
-      "cost": 4778.1039932,
-      "sleeve": "rsi2_stocks",
-      "day": "2026-12-21",
-      "order_id": "73ddeae9-98e3-48a1-96d8-c26d9777781a",
-      "time": "2026-12-21 14:30:00"
+    "XLV": {
+      "qty": 26.388368,
+      "cost": 4744.10079904,
+      "sleeve": "ibs_etfs",
+      "day": "2026-12-23",
+      "order_id": "5f3c745c-9841-4e1a-a0da-dab4ffb0e434",
+      "time": "2026-12-23 14:39:02"
     }
   },
   "seen": [
@@ -219,7 +211,10 @@
     "5845f034-9884-4341-8950-95e405ba822f",
     "24ad3687-9e2e-43c7-8a52-9dd39e1b0416",
     "32232656-ab3a-499a-81d7-15b7063d801d",
-    "8e426ce0-ac1e-4c5a-b5d9-1124df42f6bd"
+    "8e426ce0-ac1e-4c5a-b5d9-1124df42f6bd",
+    "26aed751-2114-4ae9-8511-f42ff25d8872",
+    "29c85d72-f3d7-43aa-8e65-84587a4f92cf",
+    "5f3c745c-9841-4e1a-a0da-dab4ffb0e434"
   ],
   "trades": [
     {
@@ -1765,6 +1760,40 @@
       "entry_time": "2026-12-17 14:41:13",
       "exit_time": "2026-12-22 14:30:00",
       "exit_order": "8e426ce0-ac1e-4c5a-b5d9-1124df42f6bd"
+    },
+    {
+      "symbol": "ROIV",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-21",
+      "exit_day": "2026-12-23",
+      "days": 2,
+      "qty": 113.899976,
+      "entry": 41.95,
+      "exit": 41.5,
+      "pnl": -51.25,
+      "ret": -0.01073,
+      "stop": false,
+      "entry_order": "73ddeae9-98e3-48a1-96d8-c26d9777781a",
+      "entry_time": "2026-12-21 14:30:00",
+      "exit_time": "2026-12-23 14:30:00",
+      "exit_order": "26aed751-2114-4ae9-8511-f42ff25d8872"
+    },
+    {
+      "symbol": "LLY",
+      "sleeve": "rsi2_stocks",
+      "entry_day": "2026-12-11",
+      "exit_day": "2026-12-23",
+      "days": 12,
+      "qty": 3.485832,
+      "entry": 1369.78,
+      "exit": 1328.5,
+      "pnl": -143.9,
+      "ret": -0.03014,
+      "stop": false,
+      "entry_order": "f6b231ea-bd2a-434e-b716-54f92437aa62",
+      "entry_time": "2026-12-11 14:30:02",
+      "exit_time": "2026-12-23 14:30:07",
+      "exit_order": "29c85d72-f3d7-43aa-8e65-84587a4f92cf"
     }
   ]
 }

@@ -6,50 +6,36 @@
     "candidates": []
   },
   "stock": {
-    "day": "2026-12-22",
+    "day": "2026-12-23",
     "scanned": 495,
-    "found": 6,
+    "found": 4,
     "candidates": [
       {
         "rank": 1,
-        "symbol": "XLY",
+        "symbol": "XLV",
         "sleeve": "ibs_etfs",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-22",
+        "signal_date": "2026-12-23",
         "name": "",
-        "status": "vetoed",
-        "ai_decision": "VETO",
-        "ai_reason": "AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",
+        "status": "ordered",
+        "ai_decision": "APPROVE",
+        "ai_reason": "The fund has shown a steady multi-day recovery without extreme single-day volatility, making the short-term dip buy reasonable to execute.",
         "note": ""
       },
       {
         "rank": 2,
-        "symbol": "XLC",
-        "sleeve": "ibs_etfs",
-        "action": "BUY",
-        "reason": "short-term entry signal",
-        "trend": "",
-        "signal_date": "2026-12-22",
-        "name": "",
-        "status": "vetoed",
-        "ai_decision": "VETO",
-        "ai_reason": "AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",
-        "note": ""
-      },
-      {
-        "rank": 3,
-        "symbol": "AWK",
+        "symbol": "KMB",
         "sleeve": "rsi2_stocks",
         "action": "BUY",
         "reason": "short-term entry signal",
         "trend": "",
-        "signal_date": "2026-12-22",
+        "signal_date": "2026-12-23",
         "name": "",
         "status": "vetoed",
         "ai_decision": "VETO",
-        "ai_reason": "AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",
+        "ai_reason": "The stock has broken lower in a persistent multi-week decline with no signs of bottoming yet.",
         "note": ""
       }
     ]

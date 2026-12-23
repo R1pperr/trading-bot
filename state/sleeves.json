@@ -7,7 +7,7 @@
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-22"
+    "stock": "2026-12-23"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -405,6 +405,18 @@
       "sleeve": "rsi2_stocks",
       "spread": "wide",
       "symbol": "MSFT"
+    },
+    "5f3c745c-9841-4e1a-a0da-dab4ffb0e434": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The fund has shown a steady multi-day recovery without extreme single-day volatility, making the short-term dip buy reasonable to execute.",
+      "day": "2026-12-23",
+      "equity": 94918.96,
+      "placed_utc": "2026-12-23T14:39:02Z",
+      "pre_open": false,
+      "qty": 26.388368,
+      "sleeve": "ibs_etfs",
+      "spread": "normal",
+      "symbol": "XLV"
     },
     "6493bfe3-7f76-40f3-b84e-fffd81af80e1": {
       "ai_decision": "APPROVE",
@@ -1069,6 +1081,11 @@
       "entry_date": "2026-11-04",
       "sleeve": "rotation",
       "stop": 90.61455
+    },
+    "XLV": {
+      "entry_date": "2026-12-23",
+      "sleeve": "ibs_etfs",
+      "stop": 167.2605
     }
   },
   "rotation": {
