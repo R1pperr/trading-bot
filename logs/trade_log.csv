@@ -535,3 +535,5 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-22 14:12:04,AI_DECISION,XLC,BUY,2026-12-22,sleeve=ibs_etfs; short-term entry signal,VETO,"AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",,41.1971,115.235,,,94947.06
 2026-12-22 14:12:54,AI_DECISION,AWK,BUY,2026-12-22,sleeve=rsi2_stocks; short-term entry signal,VETO,"AI error, so no trade: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateCo",,31.3419,151.47,,,94947.06
 2026-12-22 21:18:04,DAILY_SUMMARY,,,,,,,,,,,,
+2026-12-23 14:13:10,ORDER,LLY,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,3.4858,1327.0,29c85d72-f3d7-43aa-8e65-84587a4f92cf,pending_new,95019.06
+2026-12-23 14:13:10,ORDER,ROIV,,,sleeve=rsi2_stocks; RSI(2) exit rule,,,sell,113.9,42.39,26aed751-2114-4ae9-8511-f42ff25d8872,pending_new,95019.06

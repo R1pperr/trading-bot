@@ -3,7 +3,7 @@
     "ibs_etfs": -1226.93,
     "momentum_stocks": -557.41,
     "rotation": -693.55,
-    "rsi2_stocks": -1739.2
+    "rsi2_stocks": -1838.2
   },
   "days": {
     "crypto": "2026-11-02",
@@ -1060,16 +1060,6 @@
     ]
   },
   "positions": {
-    "LLY": {
-      "entry_date": "2026-12-11",
-      "sleeve": "rsi2_stocks",
-      "stop": 1273.7001
-    },
-    "ROIV": {
-      "entry_date": "2026-12-21",
-      "sleeve": "rsi2_stocks",
-      "stop": 38.7624
-    },
     "SPY": {
       "entry_date": "2026-12-04",
       "sleeve": "rotation",
