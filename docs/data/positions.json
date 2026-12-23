@@ -5,14 +5,14 @@
     "sleeve": "rotation",
     "qty": 6.581716,
     "avg_entry_price": 733.22,
-    "current_price": 734.431,
-    "market_value": 4833.816264,
-    "unrealized_pl": 7.970458,
-    "unrealized_pl_pct": 0.00165,
-    "change_today_pct": 0.00786,
+    "current_price": 734.79,
+    "market_value": 4836.1791,
+    "unrealized_pl": 10.333294,
+    "unrealized_pl_pct": 0.00214,
+    "change_today_pct": 0.00836,
     "stop_price": 681.89,
     "entry_date": "2026-12-04",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "VNQ",
@@ -20,14 +20,14 @@
     "sleeve": "rotation",
     "qty": 51.288433,
     "avg_entry_price": 97.46,
-    "current_price": 96.925,
-    "market_value": 4971.131369,
-    "unrealized_pl": -27.439311,
-    "unrealized_pl_pct": -0.00549,
-    "change_today_pct": 0.009,
+    "current_price": 96.96,
+    "market_value": 4972.926464,
+    "unrealized_pl": -25.644216,
+    "unrealized_pl_pct": -0.00513,
+    "change_today_pct": 0.00937,
     "stop_price": 90.64,
     "entry_date": "2026-11-04",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "XLV",
@@ -35,13 +35,13 @@
     "sleeve": "ibs_etfs",
     "qty": 26.388368,
     "avg_entry_price": 179.78,
-    "current_price": 179.81,
-    "market_value": 4744.89245,
-    "unrealized_pl": 0.791651,
-    "unrealized_pl_pct": 0.00017,
-    "change_today_pct": 0.00711,
+    "current_price": 179.86,
+    "market_value": 4746.211868,
+    "unrealized_pl": 2.111069,
+    "unrealized_pl_pct": 0.00044,
+    "change_today_pct": 0.00739,
     "stop_price": 167.2,
     "entry_date": "2026-12-23",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   }
 ]
