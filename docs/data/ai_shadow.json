@@ -16,6 +16,11 @@
   "ai_errors": 12,
   "latest": [
     {
+      "time_utc": "2026-12-24 14:13:34",
+      "symbol": "MRNA",
+      "reason": "The stock exhibits wide, choppy swings with repeated sharp reversals across the range rather than establishing a sustained trend."
+    },
+    {
       "time_utc": "2026-12-23 14:39:25",
       "symbol": "KMB",
       "reason": "The stock has broken lower in a persistent multi-week decline with no signs of bottoming yet."
@@ -59,11 +64,6 @@
       "time_utc": "2026-12-03 14:20:25",
       "symbol": "HPE",
       "reason": "The stock has fallen sharply over the past month with wild, erratic swings, including a huge one-day jump and immediate reversal, so the long-term signal looks unreliable."
-    },
-    {
-      "time_utc": "2026-12-03 14:20:17",
-      "symbol": "AAOI",
-      "reason": "The stock has fallen sharply for weeks with violent daily swings, contradicting the strong-momentum premise and making the long-term entry signal look unreliable right now."
     }
   ]
 }

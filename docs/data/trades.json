@@ -1,5 +1,19 @@
 [
   {
+    "time_utc": "2026-12-24 14:13:34",
+    "event": "AI_DECISION",
+    "symbol": "MRNA",
+    "asset_class": "stock",
+    "sleeve": "momentum_stocks",
+    "side": "buy",
+    "qty": 7.5383,
+    "price": 252.11,
+    "order_status": "",
+    "reason": "long-term entry signal",
+    "ai_decision": "VETO",
+    "ai_reason": "The stock exhibits wide, choppy swings with repeated sharp reversals across the range rather than establishing a sustained trend."
+  },
+  {
     "time_utc": "2026-12-23 14:39:25",
     "event": "AI_DECISION",
     "symbol": "KMB",
@@ -1384,19 +1398,5 @@
     "reason": "long-term entry signal",
     "ai_decision": "VETO",
     "ai_reason": "The stock has fallen sharply over the past month with violent, choppy daily swings, including a huge drop and rebound, so the long-term entry signal looks unreliable."
-  },
-  {
-    "time_utc": "2026-12-02 14:18:04",
-    "event": "AI_DECISION",
-    "symbol": "MU",
-    "asset_class": "stock",
-    "sleeve": "momentum_stocks",
-    "side": "buy",
-    "qty": 2.7096,
-    "price": 714.9,
-    "order_status": "",
-    "reason": "long-term entry signal",
-    "ai_decision": "VETO",
-    "ai_reason": "Prices have been extremely choppy with large sharp swings and a steep decline from the recent peak, so the long-term signal looks unreliable right now."
   }
 ]
