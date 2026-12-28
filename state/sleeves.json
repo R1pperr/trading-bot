@@ -778,6 +778,18 @@
       "spread": "wide",
       "symbol": "VLO"
     },
+    "bb515231-a5b5-4f32-9146-700ca289414c": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The stock has demonstrated a consistent upward trajectory over recent sessions without erratic wild swings.",
+      "day": "2026-12-28",
+      "equity": 95092.55,
+      "placed_utc": "2026-12-28T14:59:08Z",
+      "pre_open": false,
+      "qty": 8.326478,
+      "sleeve": "momentum_stocks",
+      "spread": "wide",
+      "symbol": "OKTA"
+    },
     "c56095b5-0cce-41fb-89a6-9f0e973a8515": {
       "ai_decision": "APPROVE",
       "ai_reason": "The latest drop is moderate, not extreme, and the prices show a mild pullback within a broader range, so the oversold signal looks reasonably usable.",
@@ -1072,6 +1084,11 @@
     ]
   },
   "positions": {
+    "OKTA": {
+      "entry_date": "2026-12-28",
+      "sleeve": "momentum_stocks",
+      "stop": 212.4213
+    },
     "SPY": {
       "entry_date": "2026-12-04",
       "sleeve": "rotation",
