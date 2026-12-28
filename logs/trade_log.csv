@@ -544,3 +544,4 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-24 14:13:34,AI_DECISION,MRNA,BUY,2026-12-24,sleeve=momentum_stocks; long-term entry signal,VETO,"The stock exhibits wide, choppy swings with repeated sharp reversals across the range rather than establishing a sustained trend.",,7.5383,252.11,,,95024.54
 2026-12-24 21:17:46,DAILY_SUMMARY,,,,,,,,,,,,
 2026-12-25 21:14:23,DAILY_SUMMARY,,,,,,,,,,,,
+2026-12-28 14:07:06,ORDER,XLV,,,sleeve=ibs_etfs; IBS exit rule,,,sell,26.3884,181.57,9d0fa749-db5f-453d-9982-735f72290424,pending_new,95126.76
