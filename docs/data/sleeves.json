@@ -46,8 +46,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 2,
-      "value": 9885.79,
-      "open_pl": 61.38,
+      "value": 9896.91,
+      "open_pl": 72.49,
       "closed_pl": -693.55
     },
     {
@@ -57,8 +57,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 2,
-      "value": 3831.82,
-      "open_pl": 22.34,
+      "value": 3838.34,
+      "open_pl": 28.86,
       "closed_pl": -557.41
     }
   ]
