@@ -5,14 +5,14 @@
     "sleeve": "momentum_stocks",
     "qty": 38.309778,
     "avg_entry_price": 49.61,
-    "current_price": 49.815,
-    "market_value": 1908.401591,
-    "unrealized_pl": 7.853504,
-    "unrealized_pl_pct": 0.00413,
-    "change_today_pct": -0.0217,
+    "current_price": 49.92,
+    "market_value": 1912.424118,
+    "unrealized_pl": 11.876031,
+    "unrealized_pl_pct": 0.00625,
+    "change_today_pct": -0.01964,
     "stop_price": 46.14,
     "entry_date": "2026-12-28",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "OKTA",
@@ -20,14 +20,14 @@
     "sleeve": "momentum_stocks",
     "qty": 8.326478,
     "avg_entry_price": 229.26,
-    "current_price": 231.02,
-    "market_value": 1923.582948,
-    "unrealized_pl": 14.654602,
-    "unrealized_pl_pct": 0.00768,
-    "change_today_pct": 0.00239,
+    "current_price": 231.2,
+    "market_value": 1925.081714,
+    "unrealized_pl": 16.153368,
+    "unrealized_pl_pct": 0.00846,
+    "change_today_pct": 0.00317,
     "stop_price": 213.21,
     "entry_date": "2026-12-28",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "SPY",
@@ -35,14 +35,14 @@
     "sleeve": "rotation",
     "qty": 6.581716,
     "avg_entry_price": 733.22,
-    "current_price": 738.3,
-    "market_value": 4859.280923,
-    "unrealized_pl": 33.435117,
-    "unrealized_pl_pct": 0.00693,
-    "change_today_pct": -0.00261,
+    "current_price": 738.74,
+    "market_value": 4862.176878,
+    "unrealized_pl": 36.331072,
+    "unrealized_pl_pct": 0.00753,
+    "change_today_pct": -0.00201,
     "stop_price": 681.89,
     "entry_date": "2026-12-04",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   },
   {
     "symbol": "VNQ",
@@ -50,13 +50,13 @@
     "sleeve": "rotation",
     "qty": 51.288433,
     "avg_entry_price": 97.46,
-    "current_price": 97.97,
-    "market_value": 5024.727781,
-    "unrealized_pl": 26.157101,
-    "unrealized_pl_pct": 0.00523,
-    "change_today_pct": -0.00071,
+    "current_price": 98.08,
+    "market_value": 5030.369509,
+    "unrealized_pl": 31.798829,
+    "unrealized_pl_pct": 0.00636,
+    "change_today_pct": 0.00041,
     "stop_price": 90.64,
     "entry_date": "2026-11-04",
-    "stop_at_alpaca": true
+    "stop_at_alpaca": false
   }
 ]
