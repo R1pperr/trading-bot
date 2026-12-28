@@ -8,13 +8,43 @@
     "pnl": 0.0
   },
   "approved": {
-    "trades": 84,
-    "win_rate": 0.4167,
-    "expectancy_pct": -0.01091,
-    "pnl": -4103.41
+    "trades": 85,
+    "win_rate": 0.4235,
+    "expectancy_pct": -0.01069,
+    "pnl": -4068.31
   },
-  "ai_errors": 12,
+  "ai_errors": 13,
   "latest": [
+    {
+      "time_utc": "2026-12-28 15:48:34",
+      "symbol": "AAOI",
+      "reason": "The stock has experienced a steep downward trend over the past month, making the long-term momentum signal unreliable."
+    },
+    {
+      "time_utc": "2026-12-28 15:21:52",
+      "symbol": "LITE",
+      "reason": "The recent price action shows extreme choppiness and sharp reversals, making the long entry signal unreliable."
+    },
+    {
+      "time_utc": "2026-12-28 14:57:17",
+      "symbol": "DELL",
+      "reason": "The stock exhibits severe volatility and wild price swings without a clear sustained trend, making the entry signal unreliable."
+    },
+    {
+      "time_utc": "2026-12-28 14:35:51",
+      "symbol": "MU",
+      "reason": "The recent price action shows extreme volatility and choppiness without a clear upward trend, making the entry signal unreliable."
+    },
+    {
+      "time_utc": "2026-12-28 14:33:00",
+      "symbol": "SNDK",
+      "reason": "The stock exhibits severe choppiness and highly erratic price swings without a clear upward trend."
+    },
+    {
+      "time_utc": "2026-12-28 14:32:25",
+      "symbol": "MRNA",
+      "reason": "The stock has experienced sharp, erratic price swings without a clear sustained direction over the past month, making the entry signal unreliable."
+    },
     {
       "time_utc": "2026-12-24 14:13:34",
       "symbol": "MRNA",
@@ -34,36 +64,6 @@
       "time_utc": "2026-12-09 14:16:30",
       "symbol": "MPC",
       "reason": "The stock is in a sustained downtrend despite temporary bounces, making a short-term buy signal unreliable."
-    },
-    {
-      "time_utc": "2026-12-08 14:11:51",
-      "symbol": "APH",
-      "reason": "The stock exhibits erratic back-and-forth swings with high volatility, indicating a choppy market without a reliable overall trend."
-    },
-    {
-      "time_utc": "2026-12-04 14:10:56",
-      "symbol": "ASX",
-      "reason": "Prices have swung wildly with several sharp one-day drops and rebounds, leaving no clear trend and making the long-term entry signal look unreliable."
-    },
-    {
-      "time_utc": "2026-12-04 14:10:48",
-      "symbol": "DELL",
-      "reason": "The price has swung wildly, with a steep slide and sharp one-day jumps and drops, so the long-term signal looks unreliable amid choppy, unstable action."
-    },
-    {
-      "time_utc": "2026-12-04 14:10:41",
-      "symbol": "MU",
-      "reason": "Prices have swung wildly with several huge one-day drops and rebounds, leaving no steady trend, so the long-term entry signal looks unreliable right now."
-    },
-    {
-      "time_utc": "2026-12-04 14:10:35",
-      "symbol": "AXTI",
-      "reason": "Prices have been extremely choppy, with huge swings up and down and a steep slide from the peak, so there is no clear trend to trust."
-    },
-    {
-      "time_utc": "2026-12-03 14:20:25",
-      "symbol": "HPE",
-      "reason": "The stock has fallen sharply over the past month with wild, erratic swings, including a huge one-day jump and immediate reversal, so the long-term signal looks unreliable."
     }
   ]
 }

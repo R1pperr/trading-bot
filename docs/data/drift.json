@@ -17,10 +17,10 @@
     },
     {
       "sleeve": "ibs_etfs",
-      "trades": 22,
-      "status": "outside",
-      "expectancy": -0.012285,
-      "win_rate": 0.5,
+      "trades": 23,
+      "status": "ok",
+      "expectancy": -0.0084155,
+      "win_rate": 0.55,
       "limits": {
         "expectancy_low": -0.00948,
         "expectancy_high": 0.0089,
@@ -28,9 +28,7 @@
         "win_high": 0.85,
         "trades": 957
       },
-      "problems": [
-        "average per trade -1.23%, tested range -0.95% to +0.89%"
-      ]
+      "problems": []
     },
     {
       "sleeve": "rsi2_stocks",

@@ -1,18 +1,33 @@
 [
   {
+    "symbol": "OKTA",
+    "asset_class": "stock",
+    "sleeve": "momentum_stocks",
+    "qty": 8.326478,
+    "avg_entry_price": 229.26,
+    "current_price": 227.435,
+    "market_value": 1893.732524,
+    "unrealized_pl": -15.195822,
+    "unrealized_pl_pct": -0.00796,
+    "change_today_pct": -0.01317,
+    "stop_price": 213.21,
+    "entry_date": "2026-12-28",
+    "stop_at_alpaca": true
+  },
+  {
     "symbol": "SPY",
     "asset_class": "stock",
     "sleeve": "rotation",
     "qty": 6.581716,
     "avg_entry_price": 733.22,
-    "current_price": 740.23,
-    "market_value": 4871.983635,
-    "unrealized_pl": 46.137829,
-    "unrealized_pl_pct": 0.00956,
-    "change_today_pct": 0.0,
+    "current_price": 736.21,
+    "market_value": 4845.525136,
+    "unrealized_pl": 19.67933,
+    "unrealized_pl_pct": 0.00408,
+    "change_today_pct": -0.00543,
     "stop_price": 681.89,
     "entry_date": "2026-12-04",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "VNQ",
@@ -20,28 +35,13 @@
     "sleeve": "rotation",
     "qty": 51.288433,
     "avg_entry_price": 97.46,
-    "current_price": 98.04,
-    "market_value": 5028.317971,
-    "unrealized_pl": 29.747291,
-    "unrealized_pl_pct": 0.00595,
-    "change_today_pct": 0.0,
+    "current_price": 98.15,
+    "market_value": 5033.959699,
+    "unrealized_pl": 35.389019,
+    "unrealized_pl_pct": 0.00708,
+    "change_today_pct": 0.00112,
     "stop_price": 90.64,
     "entry_date": "2026-11-04",
-    "stop_at_alpaca": false
-  },
-  {
-    "symbol": "XLV",
-    "asset_class": "stock",
-    "sleeve": "ibs_etfs",
-    "qty": 26.388368,
-    "avg_entry_price": 179.78,
-    "current_price": 181.48,
-    "market_value": 4788.961025,
-    "unrealized_pl": 44.860226,
-    "unrealized_pl_pct": 0.00946,
-    "change_today_pct": 0.0,
-    "stop_price": 167.2,
-    "entry_date": "2026-12-23",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   }
 ]
