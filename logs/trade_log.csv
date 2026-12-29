@@ -561,3 +561,4 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-29 14:15:18,ORDER,XLU,BUY,2026-12-29,sleeve=ibs_etfs; short-term entry signal,APPROVE,The fund is showing a steady upward recovery trend over recent sessions rather than choppy price action or an extreme spike.,buy,109.0401,43.64,17023d4f-f620-42be-b45e-abd0fca37a71,pending_new,95170.17
 2026-12-29 14:15:46,AI_DECISION,MRNA,BUY,2026-12-29,sleeve=rsi2_stocks; short-term entry signal,VETO,"The stock exhibits severe whipsaws and a sharp single-day drop, indicating erratic behavior rather than a reliable trend pullback.",,20.2654,234.81,,,95170.17
 2026-12-29 14:20:24,AI_DECISION,SNDK,BUY,2026-12-29,sleeve=momentum_stocks; long-term entry signal,VETO,"AI error, so no trade: [Errno 104] Connection reset by peer",,21.9793,86.6,,,95170.17
+2026-12-29 21:10:38,DAILY_SUMMARY,,,,,,,,,,,,
