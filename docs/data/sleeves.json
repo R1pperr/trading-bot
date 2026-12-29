@@ -24,8 +24,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 1,
-      "value": 4737.25,
-      "open_pl": -4.91,
+      "value": 4743.79,
+      "open_pl": 1.64,
       "closed_pl": -1179.69
     },
     {
@@ -46,8 +46,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 2,
-      "value": 9870.24,
-      "open_pl": 45.83,
+      "value": 9869.37,
+      "open_pl": 44.96,
       "closed_pl": -693.55
     },
     {
@@ -57,8 +57,8 @@
       "allocation": 0.2,
       "enabled": true,
       "positions": 2,
-      "value": 3886.11,
-      "open_pl": 76.64,
+      "value": 3865.78,
+      "open_pl": 56.3,
       "closed_pl": -557.41
     }
   ]
