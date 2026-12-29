@@ -7,7 +7,7 @@
   },
   "days": {
     "crypto": "2026-11-02",
-    "stock": "2026-12-28"
+    "stock": "2026-12-29"
   },
   "entries": {
     "11ee5671-d61d-4874-a4bd-a435f711dbd8": {
@@ -33,6 +33,18 @@
       "sleeve": "ibs_etfs",
       "spread": "wide",
       "symbol": "XLY"
+    },
+    "17023d4f-f620-42be-b45e-abd0fca37a71": {
+      "ai_decision": "APPROVE",
+      "ai_reason": "The fund is showing a steady upward recovery trend over recent sessions rather than choppy price action or an extreme spike.",
+      "day": "2026-12-29",
+      "equity": 95170.17,
+      "placed_utc": "2026-12-29T14:15:19Z",
+      "pre_open": true,
+      "qty": 109.040066,
+      "sleeve": "ibs_etfs",
+      "spread": null,
+      "symbol": "XLU"
     },
     "1707201c-d9e0-44ba-bb95-8a9f02278b5e": {
       "ai_decision": "APPROVE",
@@ -1115,6 +1127,11 @@
       "entry_date": "2026-11-04",
       "sleeve": "rotation",
       "stop": 90.61455
+    },
+    "XLU": {
+      "entry_date": "2026-12-29",
+      "sleeve": "ibs_etfs",
+      "stop": 40.5852
     }
   },
   "rotation": {

@@ -13,8 +13,13 @@
     "expectancy_pct": -0.01069,
     "pnl": -4068.31
   },
-  "ai_errors": 13,
+  "ai_errors": 14,
   "latest": [
+    {
+      "time_utc": "2026-12-29 14:15:46",
+      "symbol": "MRNA",
+      "reason": "The stock exhibits severe whipsaws and a sharp single-day drop, indicating erratic behavior rather than a reliable trend pullback."
+    },
     {
       "time_utc": "2026-12-28 15:48:34",
       "symbol": "AAOI",
@@ -59,11 +64,6 @@
       "time_utc": "2026-12-21 14:13:53",
       "symbol": "XLRE",
       "reason": "The recent price action has been choppy and range-bound without establishing a clear trend."
-    },
-    {
-      "time_utc": "2026-12-09 14:16:30",
-      "symbol": "MPC",
-      "reason": "The stock is in a sustained downtrend despite temporary bounces, making a short-term buy signal unreliable."
     }
   ]
 }

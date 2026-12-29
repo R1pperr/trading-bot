@@ -1,5 +1,47 @@
 [
   {
+    "time_utc": "2026-12-29 14:20:24",
+    "event": "AI_DECISION",
+    "symbol": "SNDK",
+    "asset_class": "stock",
+    "sleeve": "momentum_stocks",
+    "side": "buy",
+    "qty": 21.9793,
+    "price": 86.6,
+    "order_status": "",
+    "reason": "long-term entry signal",
+    "ai_decision": "VETO",
+    "ai_reason": "AI error, so no trade: [Errno 104] Connection reset by peer"
+  },
+  {
+    "time_utc": "2026-12-29 14:15:46",
+    "event": "AI_DECISION",
+    "symbol": "MRNA",
+    "asset_class": "stock",
+    "sleeve": "rsi2_stocks",
+    "side": "buy",
+    "qty": 20.2654,
+    "price": 234.81,
+    "order_status": "",
+    "reason": "short-term entry signal",
+    "ai_decision": "VETO",
+    "ai_reason": "The stock exhibits severe whipsaws and a sharp single-day drop, indicating erratic behavior rather than a reliable trend pullback."
+  },
+  {
+    "time_utc": "2026-12-29 14:15:18",
+    "event": "ORDER",
+    "symbol": "XLU",
+    "asset_class": "stock",
+    "sleeve": "ibs_etfs",
+    "side": "buy",
+    "qty": 109.0401,
+    "price": 43.64,
+    "order_status": "pending_new",
+    "reason": "short-term entry signal",
+    "ai_decision": "APPROVE",
+    "ai_reason": "The fund is showing a steady upward recovery trend over recent sessions rather than choppy price action or an extreme spike."
+  },
+  {
     "time_utc": "2026-12-28 15:52:14",
     "event": "ORDER",
     "symbol": "HPE",
@@ -1356,47 +1398,5 @@
     "reason": "long-term entry signal",
     "ai_decision": "VETO",
     "ai_reason": "Prices have been extremely choppy with huge swings both ways and a sharp overall decline from the highs, so there is no reliable trend to support entry."
-  },
-  {
-    "time_utc": "2026-12-03 14:19:36",
-    "event": "AI_DECISION",
-    "symbol": "AXTI",
-    "asset_class": "stock",
-    "sleeve": "momentum_stocks",
-    "side": "buy",
-    "qty": 50.1662,
-    "price": 38.47,
-    "order_status": "",
-    "reason": "long-term entry signal",
-    "ai_decision": "VETO",
-    "ai_reason": "Prices have been extremely volatile with violent swings and a steep decline from the recent peak, so the long-term signal looks unreliable right now."
-  },
-  {
-    "time_utc": "2026-12-03 14:19:28",
-    "event": "AI_DECISION",
-    "symbol": "SNDK",
-    "asset_class": "stock",
-    "sleeve": "momentum_stocks",
-    "side": "buy",
-    "qty": 20.7471,
-    "price": 93.02,
-    "order_status": "",
-    "reason": "long-term entry signal",
-    "ai_decision": "VETO",
-    "ai_reason": "The price has collapsed by more than half in a month with violent swings both ways, so the long-term strength signal looks unreliable right now."
-  },
-  {
-    "time_utc": "2026-12-03 14:19:22",
-    "event": "AI_DECISION",
-    "symbol": "MRNA",
-    "asset_class": "stock",
-    "sleeve": "momentum_stocks",
-    "side": "buy",
-    "qty": 7.6421,
-    "price": 252.535,
-    "order_status": "",
-    "reason": "long-term entry signal",
-    "ai_decision": "VETO",
-    "ai_reason": "Prices have swung wildly in both directions over the past month, with sharp drops and rebounds and no steady trend, so the long-term signal looks unreliable."
   }
 ]
