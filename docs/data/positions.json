@@ -5,14 +5,14 @@
     "sleeve": "momentum_stocks",
     "qty": 38.309778,
     "avg_entry_price": 49.61,
-    "current_price": 49.1591,
-    "market_value": 1883.274208,
-    "unrealized_pl": -17.273879,
-    "unrealized_pl_pct": -0.00909,
-    "change_today_pct": -0.01524,
+    "current_price": 49.7272,
+    "market_value": 1905.037993,
+    "unrealized_pl": 4.489906,
+    "unrealized_pl_pct": 0.00236,
+    "change_today_pct": 0.01277,
     "stop_price": 46.14,
     "entry_date": "2026-12-28",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "OKTA",
@@ -20,14 +20,14 @@
     "sleeve": "momentum_stocks",
     "qty": 8.326478,
     "avg_entry_price": 229.26,
-    "current_price": 243.3463,
-    "market_value": 2026.217613,
-    "unrealized_pl": 117.289267,
-    "unrealized_pl_pct": 0.06144,
-    "change_today_pct": 0.05358,
+    "current_price": 259.14,
+    "market_value": 2157.723509,
+    "unrealized_pl": 248.795163,
+    "unrealized_pl_pct": 0.13033,
+    "change_today_pct": 0.06862,
     "stop_price": 213.21,
     "entry_date": "2026-12-28",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "SPY",
@@ -35,14 +35,14 @@
     "sleeve": "rotation",
     "qty": 6.581716,
     "avg_entry_price": 733.22,
-    "current_price": 736.03,
-    "market_value": 4844.340427,
-    "unrealized_pl": 18.494621,
-    "unrealized_pl_pct": 0.00383,
-    "change_today_pct": -0.00345,
+    "current_price": 736.29,
+    "market_value": 4846.051674,
+    "unrealized_pl": 20.205868,
+    "unrealized_pl_pct": 0.00419,
+    "change_today_pct": 3e-05,
     "stop_price": 681.89,
     "entry_date": "2026-12-04",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   },
   {
     "symbol": "VNQ",
@@ -50,28 +50,13 @@
     "sleeve": "rotation",
     "qty": 51.288433,
     "avg_entry_price": 97.46,
-    "current_price": 97.41,
-    "market_value": 4996.006259,
-    "unrealized_pl": -2.564421,
-    "unrealized_pl_pct": -0.00051,
-    "change_today_pct": -0.00683,
+    "current_price": 97.34,
+    "market_value": 4992.416068,
+    "unrealized_pl": -6.154612,
+    "unrealized_pl_pct": -0.00123,
+    "change_today_pct": -0.00103,
     "stop_price": 90.64,
     "entry_date": "2026-11-04",
-    "stop_at_alpaca": false
-  },
-  {
-    "symbol": "XLU",
-    "asset_class": "stock",
-    "sleeve": "ibs_etfs",
-    "qty": 109.040066,
-    "avg_entry_price": 43.49,
-    "current_price": 43.47,
-    "market_value": 4739.971669,
-    "unrealized_pl": -2.180801,
-    "unrealized_pl_pct": -0.00046,
-    "change_today_pct": -0.00367,
-    "stop_price": 40.45,
-    "entry_date": "2026-12-29",
-    "stop_at_alpaca": false
+    "stop_at_alpaca": true
   }
 ]

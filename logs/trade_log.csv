@@ -563,3 +563,4 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-29 14:20:24,AI_DECISION,SNDK,BUY,2026-12-29,sleeve=momentum_stocks; long-term entry signal,VETO,"AI error, so no trade: [Errno 104] Connection reset by peer",,21.9793,86.6,,,95170.17
 2026-12-29 21:10:38,DAILY_SUMMARY,,,,,,,,,,,,
 2026-12-30 14:06:26,ORDER,XLU,,,sleeve=ibs_etfs; IBS exit rule,,,sell,109.0401,43.63,de12f6f5-19e7-4154-a8a3-a14e6d76ed42,pending_new,95258.42
+2026-12-30 14:36:03,AI_DECISION,XLRE,BUY,2026-12-30,sleeve=ibs_etfs; short-term entry signal,VETO,"AI error, so no trade: [Errno 104] Connection reset by peer",,106.0654,44.9,,,95246.77

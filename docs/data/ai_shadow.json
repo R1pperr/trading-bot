@@ -8,12 +8,12 @@
     "pnl": 0.0
   },
   "approved": {
-    "trades": 85,
-    "win_rate": 0.4235,
-    "expectancy_pct": -0.01069,
-    "pnl": -4068.31
+    "trades": 86,
+    "win_rate": 0.4302,
+    "expectancy_pct": -0.01056,
+    "pnl": -4066.13
   },
-  "ai_errors": 14,
+  "ai_errors": 15,
   "latest": [
     {
       "time_utc": "2026-12-29 14:15:46",

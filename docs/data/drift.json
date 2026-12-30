@@ -17,10 +17,10 @@
     },
     {
       "sleeve": "ibs_etfs",
-      "trades": 23,
+      "trades": 24,
       "status": "ok",
-      "expectancy": -0.0084155,
-      "win_rate": 0.55,
+      "expectancy": -0.0078015,
+      "win_rate": 0.6,
       "limits": {
         "expectancy_low": -0.00948,
         "expectancy_high": 0.0089,

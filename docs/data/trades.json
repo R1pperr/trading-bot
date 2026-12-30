@@ -1,5 +1,33 @@
 [
   {
+    "time_utc": "2026-12-30 14:36:03",
+    "event": "AI_DECISION",
+    "symbol": "XLRE",
+    "asset_class": "stock",
+    "sleeve": "ibs_etfs",
+    "side": "buy",
+    "qty": 106.0654,
+    "price": 44.9,
+    "order_status": "",
+    "reason": "short-term entry signal",
+    "ai_decision": "VETO",
+    "ai_reason": "AI error, so no trade: [Errno 104] Connection reset by peer"
+  },
+  {
+    "time_utc": "2026-12-30 14:06:26",
+    "event": "ORDER",
+    "symbol": "XLU",
+    "asset_class": "stock",
+    "sleeve": "ibs_etfs",
+    "side": "sell",
+    "qty": 109.0401,
+    "price": 43.63,
+    "order_status": "pending_new",
+    "reason": "IBS exit rule",
+    "ai_decision": "",
+    "ai_reason": ""
+  },
+  {
     "time_utc": "2026-12-29 14:20:24",
     "event": "AI_DECISION",
     "symbol": "SNDK",
@@ -1370,33 +1398,5 @@
     "reason": "long-term entry signal",
     "ai_decision": "VETO",
     "ai_reason": "Prices have swung wildly with several sharp one-day drops and rebounds, and the stock is well below its earlier level, so the long-term strength signal looks unreliable."
-  },
-  {
-    "time_utc": "2026-12-03 14:19:50",
-    "event": "AI_DECISION",
-    "symbol": "DELL",
-    "asset_class": "stock",
-    "sleeve": "momentum_stocks",
-    "side": "buy",
-    "qty": 5.4343,
-    "price": 355.13,
-    "order_status": "",
-    "reason": "long-term entry signal",
-    "ai_decision": "VETO",
-    "ai_reason": "Prices have swung wildly with a steep slide and huge one-day jumps, so there is no steady trend and the long-term signal looks unreliable."
-  },
-  {
-    "time_utc": "2026-12-03 14:19:42",
-    "event": "AI_DECISION",
-    "symbol": "MU",
-    "asset_class": "stock",
-    "sleeve": "momentum_stocks",
-    "side": "buy",
-    "qty": 2.6195,
-    "price": 736.74,
-    "order_status": "",
-    "reason": "long-term entry signal",
-    "ai_decision": "VETO",
-    "ai_reason": "Prices have been extremely choppy with huge swings both ways and a sharp overall decline from the highs, so there is no reliable trend to support entry."
   }
 ]
