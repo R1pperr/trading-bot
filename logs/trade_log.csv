@@ -577,3 +577,4 @@ time_utc,event,symbol,signal,signal_date,details,ai_decision,ai_reason,side,qty,
 2026-12-31 14:10:13,ORDER,XLF,BUY,2026-12-31,sleeve=ibs_etfs; short-term entry signal,APPROVE,The recent steady recovery from recent lows makes this modest pullback a reasonable entry point without extreme volatility.,buy,85.7054,55.49,efe48050-628c-4696-b2c4-62ee11a73e73,pending_new,95115.8
 2026-12-31 14:10:32,AI_DECISION,XLV,BUY,2026-12-31,sleeve=ibs_etfs; short-term entry signal,APPROVE,"The recent gradual recovery shows steady upward momentum, and the modest pullback does not indicate an erratic or extreme move.",,26.3289,180.63,,,95115.8
 2026-12-31 14:10:32,ORDER,XLV,BUY,2026-12-31,sleeve=ibs_etfs; short-term entry signal,APPROVE,"The recent gradual recovery shows steady upward momentum, and the modest pullback does not indicate an erratic or extreme move.",buy,26.3289,180.63,cb34a883-104f-4ddb-b91b-b555dcb7cc4a,pending_new,95115.8
+2026-12-31 21:10:45,DAILY_SUMMARY,,,,,,,,,,,,
