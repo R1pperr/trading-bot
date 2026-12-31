@@ -8,10 +8,10 @@
     "pnl": 0.0
   },
   "approved": {
-    "trades": 86,
-    "win_rate": 0.4302,
-    "expectancy_pct": -0.01056,
-    "pnl": -4066.13
+    "trades": 88,
+    "win_rate": 0.4318,
+    "expectancy_pct": -0.00929,
+    "pnl": -3893.21
   },
   "ai_errors": 15,
   "latest": [

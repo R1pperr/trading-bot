@@ -16,21 +16,45 @@
       "order_id": "1c5241bb-0aa4-4464-9d6b-0d6106dc90e1",
       "time": "2026-12-04 14:30:25"
     },
-    "OKTA": {
-      "qty": 8.326478,
-      "cost": 1908.92834628,
-      "sleeve": "momentum_stocks",
-      "day": "2026-12-28",
-      "order_id": "bb515231-a5b5-4f32-9146-700ca289414c",
-      "time": "2026-12-28 14:59:08"
+    "IWM": {
+      "qty": 18.178235,
+      "cost": 4753.608452500001,
+      "sleeve": "ibs_etfs",
+      "day": "2026-12-31",
+      "order_id": "7aa8a1f3-0d4d-4129-92fe-436e9b450731",
+      "time": "2026-12-31 14:30:04"
     },
-    "HPE": {
-      "qty": 38.309778,
-      "cost": 1900.54808658,
-      "sleeve": "momentum_stocks",
-      "day": "2026-12-28",
-      "order_id": "de826f68-2435-47c4-b131-e4f36a53cc2c",
-      "time": "2026-12-28 15:52:16"
+    "DIA": {
+      "qty": 9.533507,
+      "cost": 4740.72702589,
+      "sleeve": "ibs_etfs",
+      "day": "2026-12-31",
+      "order_id": "9e0eba25-6afa-459d-9dbc-c991ebf53942",
+      "time": "2026-12-31 14:30:04"
+    },
+    "IVV": {
+      "qty": 6.511569,
+      "cost": 4759.43601348,
+      "sleeve": "turn_of_month",
+      "day": "2026-12-31",
+      "order_id": "a0a3f580-641b-41e9-95da-d67ab60c88ee",
+      "time": "2026-12-31 14:30:05"
+    },
+    "XLF": {
+      "qty": 85.705352,
+      "cost": 4743.570027686488,
+      "sleeve": "ibs_etfs",
+      "day": "2026-12-31",
+      "order_id": "efe48050-628c-4696-b2c4-62ee11a73e73",
+      "time": "2026-12-31 14:30:06"
+    },
+    "XLV": {
+      "qty": 26.328904,
+      "cost": 4749.47099256,
+      "sleeve": "ibs_etfs",
+      "day": "2026-12-31",
+      "order_id": "cb34a883-104f-4ddb-b91b-b555dcb7cc4a",
+      "time": "2026-12-31 14:30:08"
     }
   },
   "seen": [
@@ -227,7 +251,14 @@
     "bb515231-a5b5-4f32-9146-700ca289414c",
     "de826f68-2435-47c4-b131-e4f36a53cc2c",
     "17023d4f-f620-42be-b45e-abd0fca37a71",
-    "de12f6f5-19e7-4154-a8a3-a14e6d76ed42"
+    "de12f6f5-19e7-4154-a8a3-a14e6d76ed42",
+    "5f1105cd-e5b8-463d-812a-5cd6ae954645",
+    "7aa8a1f3-0d4d-4129-92fe-436e9b450731",
+    "9e0eba25-6afa-459d-9dbc-c991ebf53942",
+    "a0a3f580-641b-41e9-95da-d67ab60c88ee",
+    "53036e86-b4b9-46bd-925c-277ef66717b6",
+    "efe48050-628c-4696-b2c4-62ee11a73e73",
+    "cb34a883-104f-4ddb-b91b-b555dcb7cc4a"
   ],
   "trades": [
     {
@@ -1841,6 +1872,40 @@
       "entry_time": "2026-12-29 14:30:12",
       "exit_time": "2026-12-30 14:30:06",
       "exit_order": "de12f6f5-19e7-4154-a8a3-a14e6d76ed42"
+    },
+    {
+      "symbol": "OKTA",
+      "sleeve": "momentum_stocks",
+      "entry_day": "2026-12-28",
+      "exit_day": "2026-12-31",
+      "days": 3,
+      "qty": 8.326478,
+      "entry": 229.26,
+      "exit": 254.03,
+      "pnl": 206.25,
+      "ret": 0.10804,
+      "stop": false,
+      "entry_order": "bb515231-a5b5-4f32-9146-700ca289414c",
+      "entry_time": "2026-12-28 14:59:08",
+      "exit_time": "2026-12-31 14:30:04",
+      "exit_order": "5f1105cd-e5b8-463d-812a-5cd6ae954645"
+    },
+    {
+      "symbol": "HPE",
+      "sleeve": "momentum_stocks",
+      "entry_day": "2026-12-28",
+      "exit_day": "2026-12-31",
+      "days": 3,
+      "qty": 38.309778,
+      "entry": 49.61,
+      "exit": 48.74,
+      "pnl": -33.33,
+      "ret": -0.01754,
+      "stop": false,
+      "entry_order": "de826f68-2435-47c4-b131-e4f36a53cc2c",
+      "entry_time": "2026-12-28 15:52:16",
+      "exit_time": "2026-12-31 14:30:05",
+      "exit_order": "53036e86-b4b9-46bd-925c-277ef66717b6"
     }
   ]
 }
